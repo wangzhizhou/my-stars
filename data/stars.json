@@ -1,7 +1,7 @@
 {
   "user": "wangzhizhou",
-  "generated_at": "2026-12-07T01:51:27+00:00",
-  "total": 665,
+  "generated_at": "2026-12-08T06:44:27+00:00",
+  "total": 666,
   "categories": {
     "🤖 AI / LLM / 智能体": [
       "morluto/rea",
@@ -28,6 +28,7 @@
       "bojieli/ai-agent-book",
       "multica-ai/multica",
       "AntonOsika/gpt-engineer",
+      "yetone/magpie",
       "2noise/ChatTTS",
       "RSSNext/Folo",
       "khoj-ai/khoj",
@@ -165,8 +166,8 @@
       "ProxymanApp/Proxyman",
       "blinksh/blink",
       "AloneMonkey/MonkeyDev",
-      "Swinject/Swinject",
       "twostraws/SwiftUI-Agent-Skill",
+      "Swinject/Swinject",
       "nalexn/clean-architecture-swiftui",
       "Lymphatus/caesium-image-compressor",
       "Dimillian/MovieSwiftUI",
@@ -182,8 +183,8 @@
       "Tencent/MLeaksFinder",
       "marmelroy/PhoneNumberKit",
       "Naituw/IPAPatch",
-      "scinfu/SwiftSoup",
       "tickstep/aliyunpan",
+      "scinfu/SwiftSoup",
       "apple/swift-protobuf",
       "XcodesOrg/xcodes",
       "Daltron/NotificationBanner",
@@ -254,8 +255,8 @@
       "swiftlang/swift-book",
       "apple/swift-openapi-generator",
       "hummingbird-project/hummingbird",
-      "apple/swift-numerics",
       "DerekSelander/LLDB",
+      "apple/swift-numerics",
       "raspu/Highlightr",
       "kentnguyen/KNSemiModalViewController",
       "danielsaidi/SwiftUIKit",
@@ -711,6 +712,39 @@
   },
   "repos": [
     {
+      "full_name": "yetone/magpie",
+      "name": "magpie",
+      "owner": "yetone",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 46722,
+      "forks": 4341,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
+        "llm",
+        "llm-gateway",
+        "macos",
+        "windows"
+      ],
+      "archived": false,
+      "fork": false,
+      "license": "MIT",
+      "created_at": "2026-09-23T16:22:35Z",
+      "pushed_at": "2026-12-08T01:00:40Z",
+      "starred_at": "2026-12-07T13:07:02Z"
+    },
+    {
       "full_name": "morinoparty/fukurou",
       "name": "fukurou",
       "owner": "morinoparty",
@@ -734,14 +768,14 @@
       "url": "https://github.com/xai-org/x-algorithm",
       "description": "Algorithm powering the For You feed on X",
       "language": "Rust",
-      "stars": 34602,
-      "forks": 5561,
+      "stars": 34623,
+      "forks": 5563,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2026-01-19T23:12:35Z",
-      "pushed_at": "2026-12-05T18:50:21Z",
+      "pushed_at": "2026-12-08T04:09:36Z",
       "starred_at": "2026-11-18T15:57:07Z"
     },
     {
@@ -783,8 +817,8 @@
       "url": "https://github.com/lax1dude/eaglerxserver",
       "description": "",
       "language": "Java",
-      "stars": 219,
-      "forks": 429,
+      "stars": 220,
+      "forks": 430,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -826,8 +860,8 @@
       "url": "https://github.com/mobile-next/mobile-mcp",
       "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
       "language": "TypeScript",
-      "stars": 11152,
-      "forks": 995,
+      "stars": 11180,
+      "forks": 993,
       "topics": [
         "agent",
         "android",
@@ -862,7 +896,7 @@
       "url": "https://github.com/twostraws/Swift-Agent-Skills",
       "description": "A curated directory of open-source AI agent skills for Swift and Apple platform development.",
       "language": "",
-      "stars": 3124,
+      "stars": 3125,
       "forks": 121,
       "topics": [],
       "archived": false,
@@ -879,8 +913,8 @@
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 491489,
-      "forks": 118615,
+      "stars": 492823,
+      "forks": 118842,
       "topics": [
         "agent-skills",
         "ai",
@@ -907,7 +941,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2026-04-14T00:51:32Z",
-      "pushed_at": "2026-12-07T01:48:50Z",
+      "pushed_at": "2026-12-08T06:40:19Z",
       "starred_at": "2026-10-12T19:12:03Z"
     },
     {
@@ -934,14 +968,14 @@
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 125910,
-      "forks": 16309,
+      "stars": 126139,
+      "forks": 16331,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "MIT",
       "created_at": "2025-08-09T14:03:50Z",
-      "pushed_at": "2026-12-07T01:03:46Z",
+      "pushed_at": "2026-12-08T05:59:27Z",
       "starred_at": "2026-08-21T19:03:26Z"
     },
     {
@@ -951,8 +985,8 @@
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 291594,
-      "forks": 36607,
+      "stars": 292089,
+      "forks": 36685,
       "topics": [
         "ai-agents",
         "cordis",
@@ -973,14 +1007,14 @@
       "url": "https://github.com/openai/codex",
       "description": "Lightweight coding agent that runs in your terminal",
       "language": "Rust",
-      "stars": 137482,
-      "forks": 21769,
+      "stars": 137579,
+      "forks": 21779,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2025-04-13T05:37:54Z",
-      "pushed_at": "2026-12-07T01:48:24Z",
+      "pushed_at": "2026-12-08T06:19:03Z",
       "starred_at": "2026-08-02T10:57:36Z"
     },
     {
@@ -990,8 +1024,8 @@
       "url": "https://github.com/bojieli/ai-agent-book",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "language": "Python",
-      "stars": 60927,
-      "forks": 7182,
+      "stars": 61018,
+      "forks": 7199,
       "topics": [
         "agent",
         "agent-memory",
@@ -1011,7 +1045,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2025-09-09T02:41:44Z",
-      "pushed_at": "2026-12-04T23:52:04Z",
+      "pushed_at": "2026-12-07T09:26:25Z",
       "starred_at": "2026-07-25T08:19:23Z"
     },
     {
@@ -1021,8 +1055,8 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 91564,
-      "forks": 14242,
+      "stars": 91627,
+      "forks": 14302,
       "topics": [
         "agent",
         "ai",
@@ -1042,7 +1076,7 @@
       "fork": false,
       "license": "AGPL-3.0",
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-12-06T22:50:47Z",
+      "pushed_at": "2026-12-08T06:31:24Z",
       "starred_at": "2026-07-24T17:39:43Z"
     },
     {
@@ -1074,7 +1108,7 @@
       "url": "https://github.com/fancy88/iBook",
       "description": "收藏一些电子书",
       "language": "",
-      "stars": 5670,
+      "stars": 5674,
       "forks": 1491,
       "topics": [],
       "archived": false,
@@ -1091,14 +1125,14 @@
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "language": "TypeScript",
-      "stars": 231425,
-      "forks": 31654,
+      "stars": 231697,
+      "forks": 31696,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "MIT",
       "created_at": "2025-04-30T20:08:00Z",
-      "pushed_at": "2026-12-07T01:25:49Z",
+      "pushed_at": "2026-12-08T06:43:35Z",
       "starred_at": "2026-05-07T12:41:37Z"
     },
     {
@@ -1125,8 +1159,8 @@
       "url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
-      "stars": 159501,
-      "forks": 10402,
+      "stars": 159792,
+      "forks": 10405,
       "topics": [
         "ai-tools",
         "claude-code",
@@ -1152,7 +1186,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2025-08-04T14:16:16Z",
-      "pushed_at": "2026-12-06T14:53:58Z",
+      "pushed_at": "2026-12-08T06:35:36Z",
       "starred_at": "2026-05-06T01:03:53Z"
     },
     {
@@ -1162,8 +1196,8 @@
       "url": "https://github.com/nesquena/hermes-webui",
       "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
       "language": "Python",
-      "stars": 19747,
-      "forks": 2886,
+      "stars": 19755,
+      "forks": 2890,
       "topics": [
         "agent",
         "ai-agents",
@@ -1175,7 +1209,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2026-03-30T21:50:12Z",
-      "pushed_at": "2026-12-07T01:07:23Z",
+      "pushed_at": "2026-12-08T06:00:32Z",
       "starred_at": "2026-04-15T23:09:58Z"
     },
     {
@@ -1185,8 +1219,8 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 268788,
-      "forks": 61289,
+      "stars": 269092,
+      "forks": 61387,
       "topics": [
         "ai",
         "ai-agent",
@@ -1206,7 +1240,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-07T01:50:01Z",
+      "pushed_at": "2026-12-08T06:38:44Z",
       "starred_at": "2026-04-15T15:54:59Z"
     },
     {
@@ -1216,8 +1250,8 @@
       "url": "https://github.com/procount/pinn",
       "description": "An enhanced Operating System installer for the Raspberry Pi",
       "language": "Makefile",
-      "stars": 1430,
-      "forks": 133,
+      "stars": 1431,
+      "forks": 134,
       "topics": [
         "noobs",
         "raspberry",
@@ -1241,7 +1275,7 @@
       "url": "https://github.com/lissy93/dashy",
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
-      "stars": 27165,
+      "stars": 27177,
       "forks": 1985,
       "topics": [
         "awesome",
@@ -1270,16 +1304,16 @@
       "name": "multica",
       "owner": "multica-ai",
       "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
-      "stars": 59315,
-      "forks": 7811,
+      "stars": 59491,
+      "forks": 7834,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2026-01-13T17:59:46Z",
-      "pushed_at": "2026-12-07T01:05:37Z",
+      "pushed_at": "2026-12-08T06:39:08Z",
       "starred_at": "2026-04-03T01:10:30Z"
     },
     {
@@ -1289,7 +1323,7 @@
       "url": "https://github.com/blackmatrix7/ios_rule_script",
       "description": "分流规则、重写写规则及脚本。",
       "language": "JavaScript",
-      "stars": 28797,
+      "stars": 28799,
       "forks": 4168,
       "topics": [],
       "archived": true,
@@ -1306,8 +1340,8 @@
       "url": "https://github.com/tanweai/pua",
       "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wang · ORCID: 0009-0002-7976-4689 · DOI: 10.5281/zenodo.24156132)",
       "language": "Python",
-      "stars": 19948,
-      "forks": 1217,
+      "stars": 19958,
+      "forks": 1218,
       "topics": [
         "agency",
         "agent",
@@ -1328,8 +1362,8 @@
       "url": "https://github.com/songquanpeng/one-api",
       "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
       "language": "JavaScript",
-      "stars": 37527,
-      "forks": 6887,
+      "stars": 37533,
+      "forks": 6888,
       "topics": [
         "api",
         "api-gateway",
@@ -1357,8 +1391,8 @@
       "url": "https://github.com/BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 64625,
-      "forks": 13860,
+      "stars": 64703,
+      "forks": 13889,
       "topics": [
         "ai-gateway",
         "anthropic",
@@ -1381,7 +1415,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2023-07-27T00:09:52Z",
-      "pushed_at": "2026-12-07T01:38:04Z",
+      "pushed_at": "2026-12-08T06:42:41Z",
       "starred_at": "2026-03-23T04:44:17Z"
     },
     {
@@ -1391,7 +1425,7 @@
       "url": "https://github.com/larksuite/openclaw-lark",
       "description": "飞书官方出品的 OpenClaw 飞书/Lark Channel 插件",
       "language": "TypeScript",
-      "stars": 2386,
+      "stars": 2385,
       "forks": 317,
       "topics": [],
       "archived": false,
@@ -1409,7 +1443,7 @@
       "description": "qqbot",
       "language": "TypeScript",
       "stars": 1550,
-      "forks": 202,
+      "forks": 201,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -1425,7 +1459,7 @@
       "url": "https://github.com/666OS/ClashMac",
       "description": "Native Proxy Experience Built for macOS",
       "language": "",
-      "stars": 6346,
+      "stars": 6347,
       "forks": 262,
       "topics": [
         "clash",
@@ -1450,8 +1484,8 @@
       "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
       "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
       "language": "",
-      "stars": 6701,
-      "forks": 267,
+      "stars": 6725,
+      "forks": 269,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -1489,8 +1523,8 @@
       "url": "https://github.com/Fission-AI/OpenSpec",
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "TypeScript",
-      "stars": 76549,
-      "forks": 5254,
+      "stars": 76648,
+      "forks": 5258,
       "topics": [
         "ai",
         "context-engineering",
@@ -1507,7 +1541,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2025-08-05T10:37:45Z",
-      "pushed_at": "2026-12-07T01:46:03Z",
+      "pushed_at": "2026-12-08T03:55:52Z",
       "starred_at": "2026-03-09T03:03:14Z"
     },
     {
@@ -1517,8 +1551,8 @@
       "url": "https://github.com/dortania/OpenCore-Legacy-Patcher",
       "description": "Experience macOS just like before",
       "language": "Python",
-      "stars": 19196,
-      "forks": 2099,
+      "stars": 19213,
+      "forks": 2098,
       "topics": [
         "big-sur",
         "macos",
@@ -1539,7 +1573,7 @@
       "url": "https://github.com/sipeed/picoclaw",
       "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity",
       "language": "Go",
-      "stars": 30187,
+      "stars": 30195,
       "forks": 4394,
       "topics": [],
       "archived": false,
@@ -1556,8 +1590,8 @@
       "url": "https://github.com/acmesh-official/acme.sh",
       "description": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
       "language": "Shell",
-      "stars": 48031,
-      "forks": 5722,
+      "stars": 48037,
+      "forks": 5719,
       "topics": [
         "acme",
         "acme-challenge",
@@ -1582,7 +1616,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2015-12-26T12:56:33Z",
-      "pushed_at": "2026-12-07T01:41:26Z",
+      "pushed_at": "2026-12-07T06:44:11Z",
       "starred_at": "2026-03-03T08:36:16Z"
     },
     {
@@ -1592,8 +1626,8 @@
       "url": "https://github.com/caddyserver/caddy",
       "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
       "language": "Go",
-      "stars": 80054,
-      "forks": 5410,
+      "stars": 80092,
+      "forks": 5415,
       "topics": [
         "acme",
         "automatic-https",
@@ -1644,7 +1678,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-07-21T16:30:07Z",
-      "pushed_at": "2026-12-04T04:29:46Z",
+      "pushed_at": "2026-12-07T13:21:30Z",
       "starred_at": "2026-02-16T08:41:38Z"
     },
     {
@@ -1654,7 +1688,7 @@
       "url": "https://github.com/Moo-Ack-Productions/MCprep",
       "description": "Blender python addon to increase workflow for creating minecraft renders and animations",
       "language": "Python",
-      "stars": 393,
+      "stars": 395,
       "forks": 32,
       "topics": [],
       "archived": false,
@@ -1671,7 +1705,7 @@
       "url": "https://github.com/DistroAV/DistroAV",
       "description": "DistroAV (formerly OBS-NDI): NDI integration for OBS Studio",
       "language": "C++",
-      "stars": 4651,
+      "stars": 4652,
       "forks": 440,
       "topics": [
         "audio",
@@ -1689,7 +1723,7 @@
       "fork": false,
       "license": "GPL-2.0",
       "created_at": "2016-10-22T14:07:25Z",
-      "pushed_at": "2026-12-01T03:15:18Z",
+      "pushed_at": "2026-12-07T02:04:38Z",
       "starred_at": "2026-02-06T12:46:51Z"
     },
     {
@@ -1719,7 +1753,7 @@
       "fork": false,
       "license": "",
       "created_at": "2025-06-02T23:30:27Z",
-      "pushed_at": "2026-12-06T03:02:20Z",
+      "pushed_at": "2026-12-07T18:12:29Z",
       "starred_at": "2026-02-04T01:15:01Z"
     },
     {
@@ -1751,8 +1785,8 @@
       "url": "https://github.com/blender/blender",
       "description": "Official mirror of Blender",
       "language": "C++",
-      "stars": 23152,
-      "forks": 3808,
+      "stars": 23231,
+      "forks": 3820,
       "topics": [
         "3d",
         "animation",
@@ -1765,7 +1799,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2019-10-09T12:47:28Z",
-      "pushed_at": "2026-12-05T21:21:53Z",
+      "pushed_at": "2026-12-08T06:25:53Z",
       "starred_at": "2026-02-02T02:26:41Z"
     },
     {
@@ -1804,7 +1838,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2024-12-06T13:56:05Z",
-      "pushed_at": "2026-11-13T21:40:49Z",
+      "pushed_at": "2026-12-07T18:00:41Z",
       "starred_at": "2026-02-01T02:11:07Z"
     },
     {
@@ -1814,8 +1848,8 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
-      "stars": 395745,
-      "forks": 83101,
+      "stars": 395833,
+      "forks": 83117,
       "topics": [
         "ai",
         "assistant",
@@ -1829,7 +1863,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2025-11-24T10:16:47Z",
-      "pushed_at": "2026-12-07T01:50:40Z",
+      "pushed_at": "2026-12-08T06:43:28Z",
       "starred_at": "2026-01-31T10:35:06Z"
     },
     {
@@ -1879,7 +1913,7 @@
       "url": "https://github.com/toolbox4minecraft/amidst",
       "description": "Advanced Minecraft Interface and Data/Structure Tracking",
       "language": "Java",
-      "stars": 2266,
+      "stars": 2267,
       "forks": 234,
       "topics": [
         "minecraft"
@@ -1915,8 +1949,8 @@
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 213334,
-      "forks": 61770,
+      "stars": 213438,
+      "forks": 61774,
       "topics": [
         "ai",
         "apis",
@@ -1943,7 +1977,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-07T01:49:44Z",
+      "pushed_at": "2026-12-08T06:03:41Z",
       "starred_at": "2026-01-19T01:59:24Z"
     },
     {
@@ -1953,8 +1987,8 @@
       "url": "https://github.com/tw93/Mole",
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
-      "stars": 77402,
-      "forks": 2818,
+      "stars": 77540,
+      "forks": 2827,
       "topics": [
         "analyzer",
         "appcleaner",
@@ -1981,7 +2015,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2025-09-23T06:38:40Z",
-      "pushed_at": "2026-12-06T16:18:33Z",
+      "pushed_at": "2026-12-08T04:23:37Z",
       "starred_at": "2025-12-24T14:21:26Z"
     },
     {
@@ -2036,8 +2070,8 @@
       "url": "https://github.com/apple-aiml-research/ml-sharp",
       "description": "Sharp Monocular View Synthesis in Less Than a Second",
       "language": "Python",
-      "stars": 9443,
-      "forks": 694,
+      "stars": 9449,
+      "forks": 695,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -2074,7 +2108,7 @@
       "url": "https://github.com/docmirror/dev-sidecar",
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
       "language": "Vue",
-      "stars": 25363,
+      "stars": 25378,
       "forks": 3074,
       "topics": [
         "dev-sidecar",
@@ -2119,7 +2153,7 @@
       "url": "https://github.com/rust-lang/rust.vim",
       "description": "Vim configuration for Rust.",
       "language": "Vim Script",
-      "stars": 4218,
+      "stars": 4220,
       "forks": 328,
       "topics": [],
       "archived": false,
@@ -2136,7 +2170,7 @@
       "url": "https://github.com/apple/swift-container-plugin",
       "description": "Build and publish container images using Swift Package Manager",
       "language": "Swift",
-      "stars": 397,
+      "stars": 396,
       "forks": 30,
       "topics": [
         "containers",
@@ -2179,7 +2213,7 @@
       "description": "Simple lib to create inventory GUIs for Bukkit platforms.",
       "language": "Java",
       "stars": 464,
-      "forks": 85,
+      "forks": 86,
       "topics": [
         "bukkit",
         "gui",
@@ -2200,8 +2234,8 @@
       "url": "https://github.com/esp-rs/esp-hal",
       "description": "no_std Hardware Abstraction Layers for ESP32 microcontrollers",
       "language": "Rust",
-      "stars": 2231,
-      "forks": 555,
+      "stars": 2232,
+      "forks": 557,
       "topics": [
         "embedded",
         "embedded-hal",
@@ -2212,7 +2246,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2021-11-18T19:26:54Z",
-      "pushed_at": "2026-12-06T11:07:49Z",
+      "pushed_at": "2026-12-07T17:05:15Z",
       "starred_at": "2025-08-21T06:07:11Z"
     },
     {
@@ -2239,7 +2273,7 @@
       "url": "https://github.com/kuleshov-group/bd3lms",
       "description": "[ICLR 2025 Oral] Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models",
       "language": "Python",
-      "stars": 1044,
+      "stars": 1045,
       "forks": 82,
       "topics": [],
       "archived": false,
@@ -2257,7 +2291,7 @@
       "description": "Ananke: A theme for Hugo Sites",
       "language": "CSS",
       "stars": 1400,
-      "forks": 1225,
+      "forks": 1226,
       "topics": [
         "hugo",
         "hugo-blog",
@@ -2275,7 +2309,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2017-04-11T01:24:05Z",
-      "pushed_at": "2026-12-01T15:31:59Z",
+      "pushed_at": "2026-12-07T02:47:36Z",
       "starred_at": "2025-08-03T03:58:06Z"
     },
     {
@@ -2285,8 +2319,8 @@
       "url": "https://github.com/astral-sh/uv",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "language": "Rust",
-      "stars": 93111,
-      "forks": 4035,
+      "stars": 93147,
+      "forks": 3983,
       "topics": [
         "packaging",
         "python",
@@ -2297,7 +2331,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2023-10-02T20:24:11Z",
-      "pushed_at": "2026-12-06T00:25:55Z",
+      "pushed_at": "2026-12-08T06:00:08Z",
       "starred_at": "2025-07-30T01:49:01Z"
     },
     {
@@ -2307,14 +2341,14 @@
       "url": "https://github.com/espressif/esp-idf",
       "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
       "language": "C",
-      "stars": 19689,
-      "forks": 8647,
+      "stars": 19700,
+      "forks": 8649,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2016-08-17T10:40:35Z",
-      "pushed_at": "2026-12-06T16:48:34Z",
+      "pushed_at": "2026-12-07T22:22:02Z",
       "starred_at": "2025-07-28T15:29:13Z"
     },
     {
@@ -2331,7 +2365,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-11-21T03:27:08Z",
-      "pushed_at": "2026-12-06T17:48:13Z",
+      "pushed_at": "2026-12-07T08:03:56Z",
       "starred_at": "2025-07-28T15:20:24Z"
     },
     {
@@ -2353,7 +2387,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2023-01-23T19:02:58Z",
-      "pushed_at": "2026-11-27T15:28:56Z",
+      "pushed_at": "2026-12-07T23:53:41Z",
       "starred_at": "2025-07-26T05:22:26Z"
     },
     {
@@ -2363,8 +2397,8 @@
       "url": "https://github.com/simple-icons/simple-icons",
       "description": "SVG icons for popular brands",
       "language": "JavaScript",
-      "stars": 26341,
-      "forks": 3218,
+      "stars": 26347,
+      "forks": 3217,
       "topics": [
         "brand",
         "brand-assets",
@@ -2390,7 +2424,7 @@
       "fork": false,
       "license": "CC0-1.0",
       "created_at": "2012-11-16T11:09:13Z",
-      "pushed_at": "2026-12-06T20:33:54Z",
+      "pushed_at": "2026-12-07T12:18:01Z",
       "starred_at": "2025-07-25T01:35:05Z"
     },
     {
@@ -2417,7 +2451,7 @@
       "url": "https://github.com/iAmMccc/SmartCodable",
       "description": "SmartCodable is a data parsing library built on Swift’s Codable, designed for simple usage and strong real-world compatibility. It gracefully handles missing fields, default values, and evolving JSON structures. SmartCodable 是基于 Swift Codable 的数据解析库，主打简单易用与真实业务场景下的强兼容性，能够优雅应对不断变化的 JSON 数据。",
       "language": "Swift",
-      "stars": 775,
+      "stars": 777,
       "forks": 90,
       "topics": [
         "codable",
@@ -2521,7 +2555,7 @@
       "url": "https://github.com/aternosorg/thanos",
       "description": "PHP library to automatically detect and remove unused chunks from Minecraft worlds.",
       "language": "PHP",
-      "stars": 283,
+      "stars": 284,
       "forks": 29,
       "topics": [],
       "archived": false,
@@ -2538,7 +2572,7 @@
       "url": "https://github.com/FabricMC/fabric-api",
       "description": "Essential hooks for modding with Fabric.",
       "language": "Java",
-      "stars": 3231,
+      "stars": 3232,
       "forks": 580,
       "topics": [
         "fabric",
@@ -2549,7 +2583,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-11-04T09:02:05Z",
-      "pushed_at": "2026-12-06T11:30:34Z",
+      "pushed_at": "2026-12-07T16:42:43Z",
       "starred_at": "2025-07-15T01:51:17Z"
     },
     {
@@ -2559,7 +2593,7 @@
       "url": "https://github.com/lucko/spark",
       "description": "A performance profiler for Minecraft clients, servers, and proxies.",
       "language": "Java",
-      "stars": 1351,
+      "stars": 1352,
       "forks": 214,
       "topics": [
         "bukkit",
@@ -2632,7 +2666,7 @@
       "url": "https://github.com/Minestom/Minestom",
       "description": "26.2 Lightweight Minecraft server",
       "language": "Java",
-      "stars": 3327,
+      "stars": 3328,
       "forks": 521,
       "topics": [
         "java",
@@ -2647,7 +2681,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2019-08-03T13:22:27Z",
-      "pushed_at": "2026-12-05T14:42:33Z",
+      "pushed_at": "2026-12-07T20:12:03Z",
       "starred_at": "2025-07-15T01:26:20Z"
     },
     {
@@ -2657,7 +2691,7 @@
       "url": "https://github.com/itzg/docker-minecraft-bedrock-server",
       "description": "Containerized Minecraft Bedrock Dedicated Server with selectable version",
       "language": "Shell",
-      "stars": 1892,
+      "stars": 1893,
       "forks": 309,
       "topics": [
         "docker-image",
@@ -2708,7 +2742,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2014-05-17T22:38:17Z",
-      "pushed_at": "2026-12-06T22:59:27Z",
+      "pushed_at": "2026-12-07T14:03:05Z",
       "starred_at": "2025-07-15T01:18:32Z"
     },
     {
@@ -2719,7 +2753,7 @@
       "description": "proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies. continuation of the unmaintained proxychains project. the sf.net page is currently not updated, use releases from github release page instead.",
       "language": "C",
       "stars": 10722,
-      "forks": 1114,
+      "forks": 1115,
       "topics": [
         "hack",
         "hook",
@@ -2743,8 +2777,8 @@
       "url": "https://github.com/kata-containers/kata-containers",
       "description": "Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/",
       "language": "Rust",
-      "stars": 9285,
-      "forks": 1593,
+      "stars": 9290,
+      "forks": 1594,
       "topics": [
         "containers",
         "cri",
@@ -2764,7 +2798,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2017-12-07T05:01:12Z",
-      "pushed_at": "2026-12-05T09:59:58Z",
+      "pushed_at": "2026-12-07T15:42:40Z",
       "starred_at": "2025-06-12T02:27:49Z"
     },
     {
@@ -2774,14 +2808,14 @@
       "url": "https://github.com/swiftlang/swift-subprocess",
       "description": "Subprocess is a cross-platform package for spawning processes in Swift.",
       "language": "Swift",
-      "stars": 745,
+      "stars": 744,
       "forks": 72,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2025-03-31T22:40:16Z",
-      "pushed_at": "2026-12-05T01:00:43Z",
+      "pushed_at": "2026-12-07T23:31:33Z",
       "starred_at": "2025-06-11T13:28:49Z"
     },
     {
@@ -2791,14 +2825,14 @@
       "url": "https://github.com/apple/container",
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
-      "stars": 52246,
-      "forks": 1857,
+      "stars": 52256,
+      "forks": 1860,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2025-05-30T21:26:05Z",
-      "pushed_at": "2026-12-05T13:53:22Z",
+      "pushed_at": "2026-12-08T03:54:33Z",
       "starred_at": "2025-06-11T11:42:39Z"
     },
     {
@@ -2834,7 +2868,7 @@
       "url": "https://github.com/margelo/react-native-vision-camera",
       "description": "📸 A powerful, high-performance React Native Camera library.",
       "language": "TypeScript",
-      "stars": 9680,
+      "stars": 9682,
       "forks": 1406,
       "topics": [
         "android",
@@ -2889,7 +2923,7 @@
       "url": "https://github.com/modelcontextprotocol/swift-sdk",
       "description": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
       "language": "Swift",
-      "stars": 1592,
+      "stars": 1594,
       "forks": 291,
       "topics": [
         "mcp",
@@ -2899,7 +2933,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2025-02-05T20:50:16Z",
-      "pushed_at": "2026-12-06T22:45:18Z",
+      "pushed_at": "2026-12-07T21:51:19Z",
       "starred_at": "2025-05-09T08:02:35Z"
     },
     {
@@ -2909,8 +2943,8 @@
       "url": "https://github.com/github/github-mcp-server",
       "description": "GitHub's official MCP Server",
       "language": "Go",
-      "stars": 35028,
-      "forks": 5494,
+      "stars": 35069,
+      "forks": 5507,
       "topics": [
         "github",
         "mcp",
@@ -2920,7 +2954,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2025-03-04T16:42:04Z",
-      "pushed_at": "2026-12-04T13:47:15Z",
+      "pushed_at": "2026-12-07T14:07:52Z",
       "starred_at": "2025-04-08T05:17:06Z"
     },
     {
@@ -2930,7 +2964,7 @@
       "url": "https://github.com/openapi-ts/openapi-typescript",
       "description": "Generate TypeScript types from OpenAPI 3 specs",
       "language": "TypeScript",
-      "stars": 8445,
+      "stars": 8447,
       "forks": 671,
       "topics": [
         "openapi",
@@ -2976,7 +3010,7 @@
       "description": "Swagger Editor",
       "language": "JavaScript",
       "stars": 9480,
-      "forks": 2361,
+      "forks": 2360,
       "topics": [
         "hacktoberfest",
         "open-source",
@@ -3004,7 +3038,7 @@
       "url": "https://github.com/bilibili/GPT-SoVITS",
       "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
       "language": "Python",
-      "stars": 64440,
+      "stars": 64462,
       "forks": 6832,
       "topics": [
         "text-to-speech",
@@ -3028,8 +3062,8 @@
       "url": "https://github.com/swagger-api/swagger-ui",
       "description": "Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.",
       "language": "JavaScript",
-      "stars": 29103,
-      "forks": 9246,
+      "stars": 29105,
+      "forks": 9241,
       "topics": [
         "hacktoberfest",
         "oas",
@@ -3061,8 +3095,8 @@
       "url": "https://github.com/sqlitebrowser/sqlitebrowser",
       "description": "Official home of the DB Browser for SQLite (DB4S) project. Previously known as \"SQLite Database Browser\" and \"Database Browser for SQLite\". Website at:",
       "language": "C++",
-      "stars": 24878,
-      "forks": 2387,
+      "stars": 24877,
+      "forks": 2390,
       "topics": [
         "c-plus-plus",
         "cross-platform",
@@ -3076,7 +3110,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2014-05-04T01:54:44Z",
-      "pushed_at": "2026-12-07T00:17:24Z",
+      "pushed_at": "2026-12-08T00:18:11Z",
       "starred_at": "2025-03-01T13:33:27Z"
     },
     {
@@ -3086,8 +3120,8 @@
       "url": "https://github.com/swiftlang/swift-llbuild",
       "description": "A low-level build system, used by Xcode and the Swift Package Manager",
       "language": "C++",
-      "stars": 1287,
-      "forks": 244,
+      "stars": 1289,
+      "forks": 243,
       "topics": [
         "build-system",
         "build-tool",
@@ -3099,7 +3133,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2015-10-23T21:15:45Z",
-      "pushed_at": "2026-12-06T09:42:47Z",
+      "pushed_at": "2026-12-08T02:43:31Z",
       "starred_at": "2025-02-28T10:36:27Z"
     },
     {
@@ -3109,8 +3143,8 @@
       "url": "https://github.com/BurntSushi/ripgrep",
       "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
       "language": "Rust",
-      "stars": 70852,
-      "forks": 3496,
+      "stars": 70924,
+      "forks": 3431,
       "topics": [
         "cli",
         "command-line",
@@ -3137,7 +3171,7 @@
       "url": "https://github.com/cross-rs/cross",
       "description": "“Zero setup” cross compilation and “cross testing” of Rust crates",
       "language": "Rust",
-      "stars": 8370,
+      "stars": 8371,
       "forks": 472,
       "topics": [
         "aarch64",
@@ -3196,8 +3230,8 @@
       "url": "https://github.com/clap-rs/clap",
       "description": "A full featured, fast Command Line Argument Parser for Rust",
       "language": "Rust",
-      "stars": 17036,
-      "forks": 1455,
+      "stars": 17057,
+      "forks": 1408,
       "topics": [
         "argument-parser",
         "argument-parsing",
@@ -3277,8 +3311,8 @@
       "url": "https://github.com/sczhou/CodeFormer",
       "description": "[NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer",
       "language": "Python",
-      "stars": 18283,
-      "forks": 3726,
+      "stars": 18286,
+      "forks": 3727,
       "topics": [
         "codebook",
         "codeformer",
@@ -3303,7 +3337,7 @@
       "url": "https://github.com/kitspace/awesome-electronics",
       "description": "A curated list of awesome resources for Electronic Engineers and hobbyists",
       "language": "",
-      "stars": 8431,
+      "stars": 8435,
       "forks": 565,
       "topics": [
         "altium",
@@ -3329,8 +3363,8 @@
       "url": "https://github.com/nhivp/Awesome-Embedded",
       "description": "A curated list of awesome embedded programming.",
       "language": "",
-      "stars": 9394,
-      "forks": 1265,
+      "stars": 9400,
+      "forks": 1268,
       "topics": [
         "ai",
         "autosar",
@@ -3366,8 +3400,8 @@
       "url": "https://github.com/mezod/awesome-indie",
       "description": "Resources for independent developers to make money",
       "language": "",
-      "stars": 12032,
-      "forks": 785,
+      "stars": 12033,
+      "forks": 784,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3394,7 +3428,7 @@
       "description": "🎬 A curated list of movies every hacker & cyberpunk must watch.",
       "language": "Shell",
       "stars": 12038,
-      "forks": 928,
+      "forks": 927,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3419,8 +3453,8 @@
       "url": "https://github.com/skywind3000/awesome-cheatsheets",
       "description": "超级速查表 - 编程语言、框架和开发工具的速查表，单个文件包含一切你需要知道的东西 :zap:",
       "language": "Shell",
-      "stars": 12635,
-      "forks": 2083,
+      "stars": 12633,
+      "forks": 2082,
       "topics": [
         "adb",
         "awesome",
@@ -3446,7 +3480,7 @@
       "url": "https://github.com/markets/awesome-ruby",
       "description": "💎 A collection of awesome Ruby libraries, tools, frameworks and software",
       "language": "",
-      "stars": 14195,
+      "stars": 14198,
       "forks": 1767,
       "topics": [
         "awesome",
@@ -3470,7 +3504,7 @@
       "url": "https://github.com/thibmaek/awesome-raspberry-pi",
       "description": "📝 A curated list of awesome Raspberry Pi tools, projects, images and resources",
       "language": "Shell",
-      "stars": 17222,
+      "stars": 17226,
       "forks": 1165,
       "topics": [
         "awesome",
@@ -3484,7 +3518,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2016-09-16T13:05:57Z",
-      "pushed_at": "2026-11-11T17:12:03Z",
+      "pushed_at": "2026-12-07T18:04:48Z",
       "starred_at": "2025-02-13T02:06:10Z"
     },
     {
@@ -3494,7 +3528,7 @@
       "url": "https://github.com/pointfreeco/swift-snapshot-testing",
       "description": "📸 Delightful Swift snapshot testing.",
       "language": "Swift",
-      "stars": 4401,
+      "stars": 4404,
       "forks": 689,
       "topics": [
         "screenshot-testing",
@@ -3516,7 +3550,7 @@
       "url": "https://github.com/hummingbird-project/hummingbird-examples",
       "description": "Examples demonstrating various aspects of the Hummingbird swift server framework",
       "language": "Swift",
-      "stars": 153,
+      "stars": 152,
       "forks": 36,
       "topics": [
         "examples",
@@ -3539,8 +3573,8 @@
       "url": "https://github.com/deepseek-ai/DeepSeek-R1",
       "description": "",
       "language": "",
-      "stars": 92067,
-      "forks": 11649,
+      "stars": 92074,
+      "forks": 11646,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -3567,7 +3601,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2023-11-28T12:10:25Z",
-      "pushed_at": "2026-12-05T03:00:40Z",
+      "pushed_at": "2026-12-08T03:56:59Z",
       "starred_at": "2025-02-10T01:25:12Z"
     },
     {
@@ -3577,7 +3611,7 @@
       "url": "https://github.com/easychen/one-person-businesses-methodology",
       "description": "一人公司方法论",
       "language": "",
-      "stars": 8398,
+      "stars": 8401,
       "forks": 605,
       "topics": [],
       "archived": false,
@@ -3611,8 +3645,8 @@
       "url": "https://github.com/beeware/Python-Apple-support",
       "description": "A meta-package for building a version of Python that can be embedded into a macOS, iOS, tvOS or watchOS project.",
       "language": "Makefile",
-      "stars": 1375,
-      "forks": 209,
+      "stars": 1376,
+      "forks": 210,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -3629,7 +3663,7 @@
       "description": "A high-level build system based on llbuild, used by Xcode, Swift Playground, and the Swift Package Manager",
       "language": "Swift",
       "stars": 2254,
-      "forks": 254,
+      "forks": 255,
       "topics": [
         "build",
         "build-system",
@@ -3642,7 +3676,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2025-01-28T18:53:28Z",
-      "pushed_at": "2026-12-06T10:00:00Z",
+      "pushed_at": "2026-12-08T03:01:04Z",
       "starred_at": "2025-02-02T08:54:49Z"
     },
     {
@@ -3652,8 +3686,8 @@
       "url": "https://github.com/deepseek-ai/DeepSeek-V3",
       "description": "",
       "language": "Python",
-      "stars": 104978,
-      "forks": 16741,
+      "stars": 104984,
+      "forks": 16734,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -3694,7 +3728,7 @@
       "url": "https://github.com/louis-e/arnis",
       "description": "Generate any location from the real world in Minecraft with a high level of detail.",
       "language": "Rust",
-      "stars": 19020,
+      "stars": 19026,
       "forks": 1614,
       "topics": [
         "minecraft",
@@ -3710,7 +3744,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2022-09-10T13:42:29Z",
-      "pushed_at": "2026-12-05T13:14:54Z",
+      "pushed_at": "2026-12-08T03:27:03Z",
       "starred_at": "2025-01-20T01:45:51Z"
     },
     {
@@ -3720,7 +3754,7 @@
       "url": "https://github.com/fatbobman/SwiftUIOverlayContainer",
       "description": "SwiftUI Overlay Container is a view container component for SwiftUI. It is a customizable, efficient and convenient view manager.",
       "language": "Swift",
-      "stars": 401,
+      "stars": 402,
       "forks": 30,
       "topics": [
         "component-library",
@@ -3745,7 +3779,7 @@
       "url": "https://github.com/apple/swift-metrics",
       "description": "Metrics API for Swift",
       "language": "Swift",
-      "stars": 799,
+      "stars": 798,
       "forks": 84,
       "topics": [
         "metrics",
@@ -3765,8 +3799,8 @@
       "url": "https://github.com/google/comprehensive-rust",
       "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
       "language": "Rust",
-      "stars": 33647,
-      "forks": 2117,
+      "stars": 33659,
+      "forks": 2118,
       "topics": [
         "android",
         "classroom",
@@ -3791,8 +3825,8 @@
       "url": "https://github.com/github/CopilotForXcode",
       "description": "AI coding assistant for Xcode",
       "language": "Swift",
-      "stars": 6427,
-      "forks": 2129,
+      "stars": 6428,
+      "forks": 2130,
       "topics": [
         "ai-assistant",
         "github-copilot",
@@ -3808,7 +3842,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2024-09-19T17:48:15Z",
-      "pushed_at": "2026-12-03T08:44:50Z",
+      "pushed_at": "2026-12-07T17:54:44Z",
       "starred_at": "2024-12-24T01:41:41Z"
     },
     {
@@ -3818,8 +3852,8 @@
       "url": "https://github.com/XiaoMi/ha_xiaomi_home",
       "description": "Xiaomi Home Integration for Home Assistant",
       "language": "Python",
-      "stars": 22407,
-      "forks": 1221,
+      "stars": 22409,
+      "forks": 1222,
       "topics": [
         "home-assistant",
         "home-assistant-integration",
@@ -3843,8 +3877,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": "",
-      "stars": 548644,
-      "forks": 38905,
+      "stars": 549225,
+      "forks": 38931,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3866,7 +3900,7 @@
       "url": "https://github.com/pointfreeco/swift-perception",
       "description": "Observable tools, backported.",
       "language": "Swift",
-      "stars": 811,
+      "stars": 810,
       "forks": 88,
       "topics": [],
       "archived": false,
@@ -3883,7 +3917,7 @@
       "url": "https://github.com/pointfreeco/swift-sharing",
       "description": "A universal solution to persistence and data sharing in surprisingly little code.",
       "language": "Swift",
-      "stars": 807,
+      "stars": 806,
       "forks": 99,
       "topics": [
         "appstorage",
@@ -3906,7 +3940,7 @@
       "url": "https://github.com/TheAlgorithms/Rust",
       "description": "All Algorithms implemented in Rust",
       "language": "Rust",
-      "stars": 26235,
+      "stars": 26241,
       "forks": 2601,
       "topics": [
         "algorithms",
@@ -3940,7 +3974,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2017-03-29T17:30:02Z",
-      "pushed_at": "2026-12-06T08:30:01Z",
+      "pushed_at": "2026-12-07T20:29:50Z",
       "starred_at": "2024-12-04T01:33:17Z"
     },
     {
@@ -4024,8 +4058,8 @@
       "url": "https://github.com/tauri-apps/tauri",
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
-      "stars": 113651,
-      "forks": 4270,
+      "stars": 113643,
+      "forks": 4272,
       "topics": [
         "app-framework",
         "cross-platform",
@@ -4041,7 +4075,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2019-07-13T09:09:37Z",
-      "pushed_at": "2026-12-06T04:56:53Z",
+      "pushed_at": "2026-12-08T06:22:05Z",
       "starred_at": "2024-11-19T01:38:13Z"
     },
     {
@@ -4095,7 +4129,7 @@
       "url": "https://github.com/Tnze/ffxiv-best-craft",
       "description": "A crafting simulator and solver for FF14 with friendly GUI.",
       "language": "Vue",
-      "stars": 240,
+      "stars": 241,
       "forks": 23,
       "topics": [
         "craft",
@@ -4119,7 +4153,7 @@
       "url": "https://github.com/Shopify/ruby-lsp",
       "description": "An opinionated language server for Ruby",
       "language": "Ruby",
-      "stars": 2046,
+      "stars": 2047,
       "forks": 304,
       "topics": [
         "lsp",
@@ -4131,7 +4165,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2022-02-25T19:13:56Z",
-      "pushed_at": "2026-12-02T14:32:56Z",
+      "pushed_at": "2026-12-07T02:14:56Z",
       "starred_at": "2024-11-17T01:58:33Z"
     },
     {
@@ -4222,8 +4256,8 @@
       "url": "https://github.com/rust-lang/mdBook",
       "description": "Create book from markdown files. Like Gitbook but implemented in Rust",
       "language": "Rust",
-      "stars": 22354,
-      "forks": 1924,
+      "stars": 22361,
+      "forks": 1922,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -4239,7 +4273,7 @@
       "url": "https://github.com/xyflow/xyflow",
       "description": "React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and infinitely customizable.",
       "language": "TypeScript",
-      "stars": 39301,
+      "stars": 39313,
       "forks": 2621,
       "topics": [
         "flowchart",
@@ -4260,7 +4294,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2019-07-15T14:47:30Z",
-      "pushed_at": "2026-12-03T10:38:33Z",
+      "pushed_at": "2026-12-07T21:21:55Z",
       "starred_at": "2024-11-15T00:35:13Z"
     },
     {
@@ -4281,7 +4315,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-02-28T04:46:47Z",
-      "pushed_at": "2026-12-07T01:06:57Z",
+      "pushed_at": "2026-12-08T02:14:42Z",
       "starred_at": "2024-11-14T01:42:17Z"
     },
     {
@@ -4308,8 +4342,8 @@
       "url": "https://github.com/khoj-ai/khoj",
       "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
       "language": "Python",
-      "stars": 38379,
-      "forks": 2580,
+      "stars": 38385,
+      "forks": 2582,
       "topics": [
         "agent",
         "ai",
@@ -4410,7 +4444,7 @@
       "url": "https://github.com/kitao/pyxel",
       "description": "A retro game engine for Python",
       "language": "Rust",
-      "stars": 18709,
+      "stars": 18716,
       "forks": 981,
       "topics": [
         "game",
@@ -4444,8 +4478,8 @@
       "url": "https://github.com/rust-lang/rustlings",
       "description": ":crab: Small exercises to get you used to reading and writing Rust code!",
       "language": "Rust",
-      "stars": 64941,
-      "forks": 11299,
+      "stars": 64956,
+      "forks": 11300,
       "topics": [
         "beginner-friendly",
         "exercises",
@@ -4456,7 +4490,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2015-09-15T02:25:18Z",
-      "pushed_at": "2026-12-01T10:22:16Z",
+      "pushed_at": "2026-12-07T20:13:26Z",
       "starred_at": "2024-11-08T00:31:31Z"
     },
     {
@@ -4466,7 +4500,7 @@
       "url": "https://github.com/mozilla/sccache",
       "description": "Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.",
       "language": "Rust",
-      "stars": 8046,
+      "stars": 8057,
       "forks": 836,
       "topics": [
         "compilation",
@@ -4479,7 +4513,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2016-04-26T20:44:16Z",
-      "pushed_at": "2026-12-06T10:29:52Z",
+      "pushed_at": "2026-12-07T23:05:28Z",
       "starred_at": "2024-11-06T17:01:49Z"
     },
     {
@@ -4510,8 +4544,8 @@
       "url": "https://github.com/ReactiveX/rxjs",
       "description": "A reactive programming library for JavaScript",
       "language": "TypeScript",
-      "stars": 31731,
-      "forks": 2979,
+      "stars": 31736,
+      "forks": 2987,
       "topics": [
         "javascript",
         "rxjs"
@@ -4547,8 +4581,8 @@
       "url": "https://github.com/rust-lang/rust-analyzer",
       "description": "A Rust compiler front-end for IDEs",
       "language": "Rust",
-      "stars": 17044,
-      "forks": 2323,
+      "stars": 17046,
+      "forks": 2324,
       "topics": [
         "hacktoberfest",
         "lsp-server",
@@ -4558,7 +4592,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2017-12-21T19:24:42Z",
-      "pushed_at": "2026-12-06T00:50:16Z",
+      "pushed_at": "2026-12-08T00:45:34Z",
       "starred_at": "2024-10-17T06:06:57Z"
     },
     {
@@ -4650,14 +4684,14 @@
       "url": "https://github.com/swiftlang/swift-java",
       "description": "Java interopability support for Swift",
       "language": "Swift",
-      "stars": 1256,
+      "stars": 1255,
       "forks": 132,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2024-09-24T17:01:00Z",
-      "pushed_at": "2026-12-05T05:16:01Z",
+      "pushed_at": "2026-12-07T08:30:03Z",
       "starred_at": "2024-09-26T18:32:26Z"
     },
     {
@@ -4667,7 +4701,7 @@
       "url": "https://github.com/vi/websocat",
       "description": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions",
       "language": "Rust",
-      "stars": 8765,
+      "stars": 8766,
       "forks": 338,
       "topics": [
         "cli",
@@ -4686,7 +4720,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-11-23T13:36:22Z",
-      "pushed_at": "2026-11-26T19:10:24Z",
+      "pushed_at": "2026-12-07T02:10:43Z",
       "starred_at": "2024-09-13T18:21:46Z"
     },
     {
@@ -4696,7 +4730,7 @@
       "url": "https://github.com/jpenilla/run-task",
       "description": "Gradle plugins adding tasks to run Minecraft server and proxy software",
       "language": "Kotlin",
-      "stars": 366,
+      "stars": 367,
       "forks": 34,
       "topics": [
         "gradle-plugin",
@@ -4714,7 +4748,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2021-05-18T11:57:41Z",
-      "pushed_at": "2026-11-28T02:52:54Z",
+      "pushed_at": "2026-12-08T06:22:21Z",
       "starred_at": "2024-09-12T01:44:34Z"
     },
     {
@@ -4724,8 +4758,8 @@
       "url": "https://github.com/NapNeko/NapCatQQ",
       "description": "Modern protocol-side framework",
       "language": "",
-      "stars": 12960,
-      "forks": 2105,
+      "stars": 12965,
+      "forks": 2102,
       "topics": [
         "napcat",
         "ncqq",
@@ -4780,7 +4814,7 @@
       "url": "https://github.com/afatcoder/LeetcodeTop",
       "description": "汇总各大互联网公司容易考察的高频leetcode题🔥",
       "language": "",
-      "stars": 20074,
+      "stars": 20071,
       "forks": 2738,
       "topics": [
         "interview",
@@ -4830,8 +4864,8 @@
       "url": "https://github.com/m-bain/whisperX",
       "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
       "language": "Python",
-      "stars": 26555,
-      "forks": 2712,
+      "stars": 26579,
+      "forks": 2718,
       "topics": [
         "asr",
         "speech",
@@ -4853,8 +4887,8 @@
       "url": "https://github.com/openai/whisper",
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
-      "stars": 114353,
-      "forks": 13844,
+      "stars": 114403,
+      "forks": 13853,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -4919,8 +4953,8 @@
       "url": "https://github.com/sunface/rust-course",
       "description": "什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最酷、最安全、最快的语言吧。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book",
       "language": "Rust",
-      "stars": 31194,
-      "forks": 2601,
+      "stars": 31200,
+      "forks": 2598,
       "topics": [
         "book",
         "chinese",
@@ -5029,7 +5063,7 @@
       "url": "https://github.com/JohnSundell/Plot",
       "description": "A DSL for writing type-safe HTML, XML and RSS in Swift.",
       "language": "Swift",
-      "stars": 2026,
+      "stars": 2025,
       "forks": 143,
       "topics": [
         "dsl",
@@ -5053,7 +5087,7 @@
       "url": "https://github.com/pointfreeco/swift-html",
       "description": "🗺  A Swift DSL for type-safe, extensible, and transformable HTML documents.",
       "language": "Swift",
-      "stars": 831,
+      "stars": 830,
       "forks": 58,
       "topics": [
         "dsl",
@@ -5097,8 +5131,8 @@
       "url": "https://github.com/fatedier/frp",
       "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
       "language": "Go",
-      "stars": 111058,
-      "forks": 15351,
+      "stars": 111097,
+      "forks": 15354,
       "topics": [
         "expose",
         "firewall",
@@ -5125,7 +5159,7 @@
       "url": "https://github.com/matteocrippa/awesome-swift",
       "description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!",
       "language": "Ruby",
-      "stars": 26412,
+      "stars": 26418,
       "forks": 3167,
       "topics": [
         "awesome",
@@ -5156,7 +5190,7 @@
       "url": "https://github.com/pointfreeco/swift-concurrency-extras",
       "description": "Useful, testable Swift concurrency.",
       "language": "Swift",
-      "stars": 494,
+      "stars": 493,
       "forks": 49,
       "topics": [],
       "archived": false,
@@ -5207,7 +5241,7 @@
       "url": "https://github.com/sickcodes/Docker-OSX",
       "description": "Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.",
       "language": "Shell",
-      "stars": 53044,
+      "stars": 53045,
       "forks": 2875,
       "topics": [
         "container",
@@ -5235,8 +5269,8 @@
       "url": "https://github.com/RSSNext/Folo",
       "description": "🧡 Folo is the AI RSS Reader",
       "language": "TypeScript",
-      "stars": 39430,
-      "forks": 2165,
+      "stars": 39449,
+      "forks": 2171,
       "topics": [
         "ai",
         "reader",
@@ -5248,7 +5282,7 @@
       "fork": false,
       "license": "AGPL-3.0",
       "created_at": "2024-04-08T03:23:35Z",
-      "pushed_at": "2026-12-02T07:45:04Z",
+      "pushed_at": "2026-12-07T15:23:43Z",
       "starred_at": "2024-08-01T10:59:41Z"
     },
     {
@@ -5275,7 +5309,7 @@
       "url": "https://github.com/pointfreeco/swift-issue-reporting",
       "description": "Report issues in your application and library code as Xcode runtime warnings, breakpoints, assertions, and do so in a testable manner.",
       "language": "Swift",
-      "stars": 532,
+      "stars": 531,
       "forks": 116,
       "topics": [
         "swift-testing",
@@ -5296,7 +5330,7 @@
       "url": "https://github.com/SCons/scons",
       "description": "SCons - a software construction tool",
       "language": "Python",
-      "stars": 2448,
+      "stars": 2449,
       "forks": 366,
       "topics": [
         "build-automation",
@@ -5327,8 +5361,8 @@
       "url": "https://github.com/tokio-rs/tokio",
       "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
       "language": "Rust",
-      "stars": 33967,
-      "forks": 3768,
+      "stars": 33997,
+      "forks": 3769,
       "topics": [
         "asynchronous",
         "networking",
@@ -5338,7 +5372,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-09-09T22:31:36Z",
-      "pushed_at": "2026-12-04T08:24:53Z",
+      "pushed_at": "2026-12-07T13:15:49Z",
       "starred_at": "2024-07-19T15:39:41Z"
     },
     {
@@ -5388,7 +5422,7 @@
       "url": "https://github.com/EmergeTools/Pow",
       "description": "Delightful SwiftUI effects for your app",
       "language": "Swift",
-      "stars": 4438,
+      "stars": 4439,
       "forks": 203,
       "topics": [
         "animation",
@@ -5413,7 +5447,7 @@
       "url": "https://github.com/project-chip/connectedhomeip",
       "description": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
       "language": "C++",
-      "stars": 9013,
+      "stars": 9017,
       "forks": 2510,
       "topics": [
         "build-with-matter",
@@ -5432,7 +5466,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2020-03-03T17:05:10Z",
-      "pushed_at": "2026-12-07T01:09:58Z",
+      "pushed_at": "2026-12-08T01:53:21Z",
       "starred_at": "2024-06-27T01:32:23Z"
     },
     {
@@ -5466,7 +5500,7 @@
       "url": "https://github.com/swiftlang/swift-embedded-examples",
       "description": "A collection of example projects using Embedded Swift",
       "language": "Swift",
-      "stars": 1050,
+      "stars": 1049,
       "forks": 92,
       "topics": [
         "embedded",
@@ -5481,7 +5515,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2023-12-01T04:16:20Z",
-      "pushed_at": "2026-12-01T00:24:31Z",
+      "pushed_at": "2026-12-08T00:17:03Z",
       "starred_at": "2024-06-15T03:13:16Z"
     },
     {
@@ -5513,7 +5547,7 @@
       "description": "A modern, expressive testing package for Swift",
       "language": "Swift",
       "stars": 2181,
-      "forks": 174,
+      "forks": 175,
       "topics": [
         "software-quality",
         "swift",
@@ -5525,7 +5559,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2022-12-19T23:51:30Z",
-      "pushed_at": "2026-12-06T18:18:32Z",
+      "pushed_at": "2026-12-08T02:58:17Z",
       "starred_at": "2024-06-12T17:47:50Z"
     },
     {
@@ -5535,7 +5569,7 @@
       "url": "https://github.com/weekend-project-space/top-rss-list",
       "description": "订阅人数最多的rss源，中文优质rss源",
       "language": "",
-      "stars": 6741,
+      "stars": 6744,
       "forks": 266,
       "topics": [
         "rss",
@@ -5573,8 +5607,8 @@
       "url": "https://github.com/2noise/ChatTTS",
       "description": "A generative speech model for daily dialogue.",
       "language": "Python",
-      "stars": 40059,
-      "forks": 4241,
+      "stars": 40062,
+      "forks": 4240,
       "topics": [
         "agent",
         "chat",
@@ -5608,8 +5642,8 @@
       "url": "https://github.com/argmaxinc/argmax-oss-swift",
       "description": "On-device Speech AI for Apple Silicon",
       "language": "Swift",
-      "stars": 6481,
-      "forks": 645,
+      "stars": 6482,
+      "forks": 640,
       "topics": [
         "inference",
         "ios",
@@ -5641,7 +5675,7 @@
       "url": "https://github.com/phiresky/sql.js-httpvfs",
       "description": "Hosting read-only SQLite databases on static file hosters like Github Pages",
       "language": "TypeScript",
-      "stars": 3713,
+      "stars": 3712,
       "forks": 106,
       "topics": [],
       "archived": false,
@@ -5678,7 +5712,7 @@
       "url": "https://github.com/amber-lang/amber",
       "description": "💎 Amber the programming language compiled to Bash/Ksh/Zsh",
       "language": "Rust",
-      "stars": 5249,
+      "stars": 5250,
       "forks": 153,
       "topics": [
         "bash",
@@ -5692,7 +5726,7 @@
       "fork": false,
       "license": "LGPL-3.0",
       "created_at": "2022-07-20T19:15:54Z",
-      "pushed_at": "2026-12-05T22:49:19Z",
+      "pushed_at": "2026-12-07T09:47:00Z",
       "starred_at": "2024-05-23T14:42:02Z"
     },
     {
@@ -5702,7 +5736,7 @@
       "url": "https://github.com/sparkle-project/Sparkle",
       "description": "A software update framework for macOS",
       "language": "Objective-C",
-      "stars": 10019,
+      "stars": 10023,
       "forks": 1162,
       "topics": [
         "framework",
@@ -5714,7 +5748,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2009-08-11T07:05:25Z",
-      "pushed_at": "2026-12-06T16:10:55Z",
+      "pushed_at": "2026-12-08T05:27:15Z",
       "starred_at": "2024-05-22T15:23:03Z"
     },
     {
@@ -5724,8 +5758,8 @@
       "url": "https://github.com/tw93/Pake",
       "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
       "language": "Rust",
-      "stars": 64290,
-      "forks": 13121,
+      "stars": 64306,
+      "forks": 13125,
       "topics": [
         "chatgpt",
         "claude",
@@ -5750,7 +5784,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2022-10-14T09:32:57Z",
-      "pushed_at": "2026-12-07T01:14:53Z",
+      "pushed_at": "2026-12-07T11:48:09Z",
       "starred_at": "2024-05-21T00:19:54Z"
     },
     {
@@ -5855,7 +5889,7 @@
       "url": "https://github.com/Querz/mcaselector",
       "description": "A tool to select chunks from Minecraft worlds for deletion or export.",
       "language": "Java",
-      "stars": 5032,
+      "stars": 5034,
       "forks": 243,
       "topics": [
         "chunks",
@@ -5873,7 +5907,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2018-04-22T22:23:26Z",
-      "pushed_at": "2026-11-04T01:01:25Z",
+      "pushed_at": "2026-12-07T18:32:51Z",
       "starred_at": "2024-05-09T01:27:16Z"
     },
     {
@@ -5883,7 +5917,7 @@
       "url": "https://github.com/markiv/SwiftUI-Shimmer",
       "description": "Shimmer is a super-light modifier that adds a shimmering effect to any SwiftUI View, for example, to show that an operation is in progress. It works well on light and dark modes, and across iOS, macOS, tvOS, watchOS and visionOS.",
       "language": "Swift",
-      "stars": 1701,
+      "stars": 1702,
       "forks": 84,
       "topics": [
         "ios",
@@ -5952,8 +5986,8 @@
       "url": "https://github.com/lihaoyun6/QuickRecorder",
       "description": "A lightweight screen recorder based on ScreenCapture Kit for macOS / 基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具",
       "language": "Swift",
-      "stars": 8840,
-      "forks": 545,
+      "stars": 8848,
+      "forks": 546,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -5969,8 +6003,8 @@
       "url": "https://github.com/TelegramMessenger/Telegram-iOS",
       "description": "Telegram-iOS",
       "language": "Swift",
-      "stars": 9591,
-      "forks": 3490,
+      "stars": 9604,
+      "forks": 3504,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -6007,8 +6041,8 @@
       "url": "https://github.com/readium/swift-toolkit",
       "description": "A toolkit for ebooks, audiobooks and comics written in Swift",
       "language": "Swift",
-      "stars": 587,
-      "forks": 270,
+      "stars": 589,
+      "forks": 269,
       "topics": [
         "audiobook",
         "audiobook-player",
@@ -6081,7 +6115,7 @@
       "url": "https://github.com/milanvarady/Applite",
       "description": "A native macOS app store for software that isn't on the App Store, backed by Homebrew Cask",
       "language": "Swift",
-      "stars": 7187,
+      "stars": 7189,
       "forks": 190,
       "topics": [
         "homebrew",
@@ -6122,7 +6156,7 @@
       "url": "https://github.com/mrkai77/Loop",
       "description": "Window management made elegant.",
       "language": "Swift",
-      "stars": 12092,
+      "stars": 12101,
       "forks": 295,
       "topics": [
         "macos",
@@ -6148,8 +6182,8 @@
       "url": "https://github.com/apple/swift-http-types",
       "description": "Version-independent HTTP currency types for Swift",
       "language": "Swift",
-      "stars": 1043,
-      "forks": 83,
+      "stars": 1042,
+      "forks": 84,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -6189,7 +6223,7 @@
       "url": "https://github.com/ProxymanApp/atlantis",
       "description": "Capture HTTP/HTTPS, and Websocket from iOS app without proxy.",
       "language": "Swift",
-      "stars": 1610,
+      "stars": 1611,
       "forks": 117,
       "topics": [
         "https-traffic",
@@ -6213,7 +6247,7 @@
       "url": "https://github.com/Ignite-Swift/Ignite",
       "description": "A static site generator for Swift developers.",
       "language": "Swift",
-      "stars": 2287,
+      "stars": 2288,
       "forks": 200,
       "topics": [],
       "archived": false,
@@ -6230,7 +6264,7 @@
       "url": "https://github.com/brendangregg/FlameGraph",
       "description": "Stack trace visualizer",
       "language": "Perl",
-      "stars": 19863,
+      "stars": 19867,
       "forks": 2106,
       "topics": [],
       "archived": false,
@@ -6248,13 +6282,13 @@
       "description": "Language Server Protocol implementation for Swift and C-based languages",
       "language": "Swift",
       "stars": 3941,
-      "forks": 417,
+      "forks": 418,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-10-26T03:39:21Z",
-      "pushed_at": "2026-12-06T09:59:52Z",
+      "pushed_at": "2026-12-08T03:00:56Z",
       "starred_at": "2024-03-20T02:24:54Z"
     },
     {
@@ -6290,8 +6324,8 @@
       "url": "https://github.com/pointfreeco/swift-dependencies",
       "description": "A dependency management library inspired by SwiftUI's \"environment.\"",
       "language": "Swift",
-      "stars": 2206,
-      "forks": 194,
+      "stars": 2207,
+      "forks": 195,
       "topics": [
         "architecture",
         "dependency-injection",
@@ -6344,7 +6378,7 @@
       "description": "Enchanted is iOS and macOS app for chatting with private self hosted language models such as Llama2, Mistral or Vicuna using Ollama.",
       "language": "Swift",
       "stars": 6029,
-      "forks": 423,
+      "forks": 424,
       "topics": [
         "ios",
         "large-language-model",
@@ -6377,7 +6411,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2021-07-19T16:45:53Z",
-      "pushed_at": "2026-12-06T09:59:34Z",
+      "pushed_at": "2026-12-08T03:00:38Z",
       "starred_at": "2024-03-11T03:16:35Z"
     },
     {
@@ -6387,8 +6421,8 @@
       "url": "https://github.com/rust-lang/rust",
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
-      "stars": 122484,
-      "forks": 16646,
+      "stars": 122547,
+      "forks": 16650,
       "topics": [
         "compiler",
         "language",
@@ -6398,7 +6432,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2010-06-16T20:39:03Z",
-      "pushed_at": "2026-12-07T00:52:48Z",
+      "pushed_at": "2026-12-08T04:49:20Z",
       "starred_at": "2024-03-07T16:50:43Z"
     },
     {
@@ -6408,8 +6442,8 @@
       "url": "https://github.com/peripheryapp/periphery",
       "description": "A tool to identify unused code in Swift projects.",
       "language": "Swift",
-      "stars": 6173,
-      "forks": 276,
+      "stars": 6172,
+      "forks": 277,
       "topics": [
         "apple",
         "ios",
@@ -6431,7 +6465,7 @@
       "url": "https://github.com/twostraws/Vortex",
       "description": "High-performance particle effects for SwiftUI.",
       "language": "Swift",
-      "stars": 1599,
+      "stars": 1598,
       "forks": 86,
       "topics": [],
       "archived": false,
@@ -6472,7 +6506,7 @@
       "url": "https://github.com/asciinema/asciinema",
       "description": "Terminal session recorder, streamer and player 📹",
       "language": "Rust",
-      "stars": 18015,
+      "stars": 18019,
       "forks": 1053,
       "topics": [
         "asciicast",
@@ -6498,7 +6532,7 @@
       "description": "Building a quick conversation-based search demo with Lepton AI.",
       "language": "TypeScript",
       "stars": 8036,
-      "forks": 976,
+      "forks": 975,
       "topics": [
         "ai",
         "ai-applications",
@@ -6519,8 +6553,8 @@
       "url": "https://github.com/docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
-      "stars": 39298,
-      "forks": 6076,
+      "stars": 39316,
+      "forks": 6023,
       "topics": [
         "docker",
         "docker-compose",
@@ -6532,7 +6566,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2013-12-09T11:40:58Z",
-      "pushed_at": "2026-12-04T11:19:51Z",
+      "pushed_at": "2026-12-07T14:55:30Z",
       "starred_at": "2024-01-24T12:12:24Z"
     },
     {
@@ -6597,8 +6631,8 @@
       "url": "https://github.com/karanpratapsingh/system-design",
       "description": "Learn how to design systems at scale and prepare for system design interviews",
       "language": "",
-      "stars": 47276,
-      "forks": 6167,
+      "stars": 47287,
+      "forks": 6169,
       "topics": [
         "architecture",
         "distributed-systems",
@@ -6644,7 +6678,7 @@
       "url": "https://github.com/Finb/Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9701,
+      "stars": 9706,
       "forks": 779,
       "topics": [
         "ios",
@@ -6661,7 +6695,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2018-03-07T08:40:20Z",
-      "pushed_at": "2026-12-04T06:42:14Z",
+      "pushed_at": "2026-12-07T02:44:00Z",
       "starred_at": "2024-01-15T01:43:39Z"
     },
     {
@@ -6671,7 +6705,7 @@
       "url": "https://github.com/elai950/AlertToast",
       "description": "Create Apple-like alerts & toasts using SwiftUI",
       "language": "Swift",
-      "stars": 2444,
+      "stars": 2443,
       "forks": 221,
       "topics": [
         "alert",
@@ -6742,7 +6776,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2019-02-15T10:36:20Z",
-      "pushed_at": "2026-12-06T07:47:46Z",
+      "pushed_at": "2026-12-07T20:31:57Z",
       "starred_at": "2024-01-12T16:04:50Z"
     },
     {
@@ -6753,7 +6787,7 @@
       "description": "A sound cloning tool with a web interface, using your voice or any sound to record audio / 一个带web界面的声音克隆工具，使用你的音色或任意声音来录制音频",
       "language": "Python",
       "stars": 8960,
-      "forks": 986,
+      "forks": 985,
       "topics": [
         "clonevoice",
         "speech-analysis",
@@ -6776,7 +6810,7 @@
       "description": "Docker Official Image packaging for Swift",
       "language": "Dockerfile",
       "stars": 1435,
-      "forks": 234,
+      "forks": 235,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -6792,8 +6826,8 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars": 189394,
-      "forks": 19440,
+      "stars": 189546,
+      "forks": 19463,
       "topics": [
         "deepseek",
         "gemma",
@@ -6814,7 +6848,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2023-06-26T19:39:32Z",
-      "pushed_at": "2026-12-05T03:00:09Z",
+      "pushed_at": "2026-12-08T04:56:14Z",
       "starred_at": "2024-01-10T10:27:45Z"
     },
     {
@@ -6824,7 +6858,7 @@
       "url": "https://github.com/opencv/opencv_contrib",
       "description": "Repository for OpenCV's extra modules",
       "language": "C++",
-      "stars": 10252,
+      "stars": 10253,
       "forks": 5967,
       "topics": [
         "opencv"
@@ -6843,8 +6877,8 @@
       "url": "https://github.com/gitui-org/gitui",
       "description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
       "language": "Rust",
-      "stars": 22706,
-      "forks": 812,
+      "stars": 22708,
+      "forks": 814,
       "topics": [
         "async",
         "bash",
@@ -6870,7 +6904,7 @@
       "url": "https://github.com/SwiftUIX/SwiftUIX",
       "description": "An exhaustive expansion of the standard SwiftUI library.",
       "language": "Swift",
-      "stars": 8210,
+      "stars": 8209,
       "forks": 502,
       "topics": [
         "attributedstring",
@@ -6962,7 +6996,7 @@
       "fork": false,
       "license": "",
       "created_at": "2012-07-19T09:38:22Z",
-      "pushed_at": "2026-12-03T11:09:03Z",
+      "pushed_at": "2026-12-07T09:12:51Z",
       "starred_at": "2024-01-06T02:19:07Z"
     },
     {
@@ -7024,8 +7058,8 @@
       "url": "https://github.com/microsoft/vscode-extension-samples",
       "description": "Sample code illustrating the VS Code extension API.",
       "language": "TypeScript",
-      "stars": 10212,
-      "forks": 3885,
+      "stars": 10213,
+      "forks": 3881,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -7064,7 +7098,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2013-11-19T04:33:23Z",
-      "pushed_at": "2026-12-01T09:05:34Z",
+      "pushed_at": "2026-12-07T13:46:31Z",
       "starred_at": "2024-01-02T01:09:05Z"
     },
     {
@@ -7074,8 +7108,8 @@
       "url": "https://github.com/home-assistant/core",
       "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
       "language": "Python",
-      "stars": 92792,
-      "forks": 39491,
+      "stars": 92784,
+      "forks": 39506,
       "topics": [
         "asyncio",
         "hacktoberfest",
@@ -7090,7 +7124,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2013-09-17T07:29:48Z",
-      "pushed_at": "2026-12-07T01:15:08Z",
+      "pushed_at": "2026-12-08T06:43:54Z",
       "starred_at": "2023-12-29T10:44:00Z"
     },
     {
@@ -7100,8 +7134,8 @@
       "url": "https://github.com/jqlang/jq",
       "description": "Command-line JSON processor",
       "language": "C",
-      "stars": 36645,
-      "forks": 2275,
+      "stars": 36706,
+      "forks": 2274,
       "topics": [
         "jq"
       ],
@@ -7109,7 +7143,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2012-07-18T19:57:25Z",
-      "pushed_at": "2026-12-06T13:09:25Z",
+      "pushed_at": "2026-12-08T03:07:32Z",
       "starred_at": "2023-12-29T10:40:20Z"
     },
     {
@@ -7119,8 +7153,8 @@
       "url": "https://github.com/noah-nuebling/mac-mouse-fix",
       "description": "Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!",
       "language": "Objective-C",
-      "stars": 11333,
-      "forks": 484,
+      "stars": 11339,
+      "forks": 485,
       "topics": [
         "3rd-party-mouse",
         "invert-scrolling",
@@ -7141,7 +7175,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2019-08-07T22:09:17Z",
-      "pushed_at": "2026-12-06T20:56:03Z",
+      "pushed_at": "2026-12-07T23:06:01Z",
       "starred_at": "2023-12-29T10:34:29Z"
     },
     {
@@ -7195,7 +7229,7 @@
       "description": "Open source implementation of Apple's Combine framework for processing values over time.",
       "language": "Swift",
       "stars": 2792,
-      "forks": 226,
+      "forks": 227,
       "topics": [
         "cocoapods",
         "combine",
@@ -7250,8 +7284,8 @@
       "url": "https://github.com/vsouza/awesome-ios",
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
-      "stars": 54226,
-      "forks": 7028,
+      "stars": 54241,
+      "forks": 7031,
       "topics": [
         "apple-swift",
         "arkit",
@@ -7281,8 +7315,8 @@
       "url": "https://github.com/mozilla-mobile/firefox-ios",
       "description": "Firefox for iOS",
       "language": "Swift",
-      "stars": 13085,
-      "forks": 3315,
+      "stars": 13083,
+      "forks": 3318,
       "topics": [
         "browser",
         "firefox",
@@ -7294,7 +7328,7 @@
       "fork": false,
       "license": "MPL-2.0",
       "created_at": "2014-11-03T19:07:02Z",
-      "pushed_at": "2026-12-06T18:10:51Z",
+      "pushed_at": "2026-12-08T06:17:10Z",
       "starred_at": "2023-12-25T12:56:56Z"
     },
     {
@@ -7304,7 +7338,7 @@
       "url": "https://github.com/jart/cosmopolitan",
       "description": "build-once run-anywhere c library",
       "language": "C",
-      "stars": 21481,
+      "stars": 21479,
       "forks": 792,
       "topics": [
         "bios",
@@ -7351,7 +7385,7 @@
       "url": "https://github.com/google/GoogleSignIn-iOS",
       "description": "Enables iOS and macOS apps to sign in with Google.",
       "language": "Objective-C",
-      "stars": 765,
+      "stars": 766,
       "forks": 292,
       "topics": [
         "authentication",
@@ -7373,7 +7407,7 @@
       "url": "https://github.com/krzysztofzablocki/LifetimeTracker",
       "description": "Find retain cycles / memory leaks sooner.",
       "language": "Swift",
-      "stars": 3315,
+      "stars": 3316,
       "forks": 153,
       "topics": [
         "ios",
@@ -7396,8 +7430,8 @@
       "url": "https://github.com/altstoreio/AltStore",
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
-      "stars": 15178,
-      "forks": 1858,
+      "stars": 15185,
+      "forks": 1862,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -7413,7 +7447,7 @@
       "url": "https://github.com/mpv-player/mpv",
       "description": "🎥 Command line media player",
       "language": "C",
-      "stars": 38473,
+      "stars": 38491,
       "forks": 3722,
       "topics": [
         "audio",
@@ -7473,7 +7507,7 @@
       "description": "YouTube video and audio extractor for iOS, watchOS, visionOS, tvOS and macOS",
       "language": "Swift",
       "stars": 430,
-      "forks": 104,
+      "forks": 103,
       "topics": [
         "audio",
         "downloader",
@@ -7490,7 +7524,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2021-09-06T21:16:00Z",
-      "pushed_at": "2026-11-30T16:02:50Z",
+      "pushed_at": "2026-12-08T03:00:45Z",
       "starred_at": "2023-12-17T08:50:52Z"
     },
     {
@@ -7500,8 +7534,8 @@
       "url": "https://github.com/ProxymanApp/Proxyman",
       "description": "The best-in-class HTTP Debugger for macOS. Capture HTTP/HTTPS from macOS, iOS, Android with a few clicks ✅",
       "language": "",
-      "stars": 7065,
-      "forks": 239,
+      "stars": 7068,
+      "forks": 240,
       "topics": [
         "debugging-tool",
         "ios",
@@ -7525,7 +7559,7 @@
       "url": "https://github.com/Tencent/QMUI_iOS",
       "description": "QMUI iOS——致力于提高项目 UI 开发效率的解决方案",
       "language": "Objective-C",
-      "stars": 7194,
+      "stars": 7193,
       "forks": 1445,
       "topics": [
         "ios",
@@ -7599,7 +7633,7 @@
       "url": "https://github.com/meta/buck",
       "description": "A fast build system that encourages the creation of small, reusable modules over a variety of platforms and languages.",
       "language": "Java",
-      "stars": 8532,
+      "stars": 8531,
       "forks": 1125,
       "topics": [
         "android",
@@ -7623,8 +7657,8 @@
       "url": "https://github.com/DovAmir/awesome-design-patterns",
       "description": "A curated list of software and architecture related design patterns.",
       "language": "",
-      "stars": 50025,
-      "forks": 3312,
+      "stars": 50042,
+      "forks": 3311,
       "topics": [
         "architecture",
         "awesome",
@@ -7650,7 +7684,7 @@
       "url": "https://github.com/tiimgreen/github-cheat-sheet",
       "description": "A list of cool features of Git and GitHub.",
       "language": "",
-      "stars": 60820,
+      "stars": 60842,
       "forks": 5493,
       "topics": [
         "awesome",
@@ -7673,8 +7707,8 @@
       "url": "https://github.com/Alamofire/Alamofire",
       "description": "Elegant HTTP Networking in Swift",
       "language": "Swift",
-      "stars": 42396,
-      "forks": 7633,
+      "stars": 42395,
+      "forks": 7634,
       "topics": [
         "alamofire",
         "carthage",
@@ -7706,8 +7740,8 @@
       "url": "https://github.com/iina/iina",
       "description": "The modern video player for macOS.",
       "language": "Swift",
-      "stars": 47453,
-      "forks": 3029,
+      "stars": 47469,
+      "forks": 3031,
       "topics": [
         "hacktoberfest",
         "macos",
@@ -7720,7 +7754,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2016-12-19T07:18:45Z",
-      "pushed_at": "2026-12-06T23:26:04Z",
+      "pushed_at": "2026-12-08T06:21:30Z",
       "starred_at": "2023-12-06T11:14:23Z"
     },
     {
@@ -7730,8 +7764,8 @@
       "url": "https://github.com/onevcat/Kingfisher",
       "description": "A lightweight, pure-Swift library for downloading and caching images from the web.",
       "language": "Swift",
-      "stars": 24417,
-      "forks": 2778,
+      "stars": 24418,
+      "forks": 2780,
       "topics": [
         "cache",
         "filters",
@@ -7747,7 +7781,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2015-04-06T14:26:21Z",
-      "pushed_at": "2026-12-06T10:16:20Z",
+      "pushed_at": "2026-12-07T14:53:39Z",
       "starred_at": "2023-12-06T11:08:34Z"
     },
     {
@@ -7819,7 +7853,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2022-10-12T21:02:32Z",
-      "pushed_at": "2026-12-02T13:23:07Z",
+      "pushed_at": "2026-12-07T18:32:52Z",
       "starred_at": "2023-12-05T01:34:01Z"
     },
     {
@@ -7829,14 +7863,14 @@
       "url": "https://github.com/swiftlang/swift-format",
       "description": "Formatting technology for Swift source code",
       "language": "Swift",
-      "stars": 2974,
+      "stars": 2973,
       "forks": 305,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2019-07-09T21:07:52Z",
-      "pushed_at": "2026-12-07T01:43:28Z",
+      "pushed_at": "2026-12-08T03:00:51Z",
       "starred_at": "2023-12-05T01:20:53Z"
     },
     {
@@ -7868,7 +7902,7 @@
       "url": "https://github.com/go-ego/gse",
       "description": "Go efficient fast multilingual NLP and text segmentation; support English, Chinese, Japanese and others.",
       "language": "Go",
-      "stars": 2851,
+      "stars": 2852,
       "forks": 233,
       "topics": [
         "chinese",
@@ -7915,7 +7949,7 @@
       "url": "https://github.com/krzysztofzablocki/Sourcery",
       "description": "Meta-programming for Swift, stop writing boilerplate code.",
       "language": "Swift",
-      "stars": 8030,
+      "stars": 8028,
       "forks": 634,
       "topics": [
         "code-generation",
@@ -7930,7 +7964,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-12-11T11:49:25Z",
-      "pushed_at": "2026-10-28T14:56:42Z",
+      "pushed_at": "2026-12-07T15:41:59Z",
       "starred_at": "2023-12-01T11:20:16Z"
     },
     {
@@ -7947,7 +7981,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2021-07-19T16:42:24Z",
-      "pushed_at": "2026-12-06T09:59:38Z",
+      "pushed_at": "2026-12-08T03:00:42Z",
       "starred_at": "2023-12-01T11:15:10Z"
     },
     {
@@ -7957,8 +7991,8 @@
       "url": "https://github.com/tickstep/aliyunpan",
       "description": "阿里云盘命令行客户端，支持JavaScript插件，支持同步备份功能。",
       "language": "Go",
-      "stars": 5146,
-      "forks": 396,
+      "stars": 5147,
+      "forks": 395,
       "topics": [
         "adrive",
         "backup",
@@ -7981,8 +8015,8 @@
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
-      "stars": 124978,
-      "forks": 67537,
+      "stars": 125051,
+      "forks": 67606,
       "topics": [
         "ai",
         "azure",
@@ -8003,7 +8037,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2023-06-19T16:28:59Z",
-      "pushed_at": "2026-12-07T01:04:52Z",
+      "pushed_at": "2026-12-08T03:29:22Z",
       "starred_at": "2023-11-17T00:41:16Z"
     },
     {
@@ -8030,7 +8064,7 @@
       "url": "https://github.com/DataDog/stratus-red-team",
       "description": ":cloud: :zap: Granular, Actionable Adversary Emulation for the Cloud",
       "language": "Go",
-      "stars": 2472,
+      "stars": 2473,
       "forks": 333,
       "topics": [
         "adversary-emulation",
@@ -8051,7 +8085,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2022-01-07T13:06:37Z",
-      "pushed_at": "2026-12-01T11:58:49Z",
+      "pushed_at": "2026-12-07T16:09:49Z",
       "starred_at": "2023-11-16T01:34:06Z"
     },
     {
@@ -8061,7 +8095,7 @@
       "url": "https://github.com/kodecocodes/swift-style-guide",
       "description": "The official Swift style guide for Kodeco.",
       "language": "",
-      "stars": 13137,
+      "stars": 13136,
       "forks": 2086,
       "topics": [],
       "archived": false,
@@ -8103,8 +8137,8 @@
       "url": "https://github.com/ByteByteGoHq/system-design-101",
       "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
       "language": "",
-      "stars": 91583,
-      "forks": 10212,
+      "stars": 91605,
+      "forks": 10213,
       "topics": [
         "aws",
         "cloud-computing",
@@ -8131,8 +8165,8 @@
       "url": "https://github.com/sindresorhus/awesome-electron",
       "description": "Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF]",
       "language": "",
-      "stars": 27383,
-      "forks": 2072,
+      "stars": 27388,
+      "forks": 2073,
       "topics": [
         "awesome",
         "awesome-list",
@@ -8153,7 +8187,7 @@
       "url": "https://github.com/google/bindiff",
       "description": "Quickly find differences and similarities in disassembled code",
       "language": "Java",
-      "stars": 3258,
+      "stars": 3260,
       "forks": 249,
       "topics": [
         "bindiff",
@@ -8199,7 +8233,7 @@
       "url": "https://github.com/aria2/aria2",
       "description": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
       "language": "C++",
-      "stars": 43738,
+      "stars": 43743,
       "forks": 3962,
       "topics": [
         "bittorrent",
@@ -8225,7 +8259,7 @@
       "url": "https://github.com/Schlaubischlump/LocationSimulator",
       "description": "MacOS application to spoof / fake / mock your iOS / iPadOS or iPhoneSimulator device location.  WatchOS and TvOS are partially supported.",
       "language": "Swift",
-      "stars": 3190,
+      "stars": 3189,
       "forks": 249,
       "topics": [
         "appkit",
@@ -8251,7 +8285,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2019-08-29T10:24:05Z",
-      "pushed_at": "2026-11-05T07:16:28Z",
+      "pushed_at": "2026-12-08T06:41:35Z",
       "starred_at": "2023-09-19T02:39:02Z"
     },
     {
@@ -8282,8 +8316,8 @@
       "url": "https://github.com/XcodesOrg/xcodes",
       "description": "The best command-line tool to install and switch between multiple versions of Xcode.",
       "language": "Swift",
-      "stars": 4911,
-      "forks": 204,
+      "stars": 4914,
+      "forks": 199,
       "topics": [
         "hacktoberfest",
         "macos",
@@ -8304,7 +8338,7 @@
       "url": "https://github.com/XcodesOrg/XcodesApp",
       "description": "The easiest way to install and switch between multiple versions of Xcode - with a mouse click.",
       "language": "Swift",
-      "stars": 8669,
+      "stars": 8674,
       "forks": 395,
       "topics": [
         "combine",
@@ -8329,7 +8363,7 @@
       "url": "https://github.com/mac-cain13/R.swift",
       "description": "Strong typed, autocompleted resources like images, fonts and segues in Swift projects",
       "language": "Swift",
-      "stars": 9547,
+      "stars": 9546,
       "forks": 771,
       "topics": [
         "autocompletion",
@@ -8356,7 +8390,7 @@
       "description": "Websockets in swift for iOS and OSX",
       "language": "Swift",
       "stars": 8640,
-      "forks": 1249,
+      "forks": 1250,
       "topics": [
         "osx",
         "protocol",
@@ -8380,7 +8414,7 @@
       "url": "https://github.com/kean/Pulse",
       "description": "Network logger for Apple platforms",
       "language": "Swift",
-      "stars": 7265,
+      "stars": 7267,
       "forks": 382,
       "topics": [
         "ios",
@@ -8404,8 +8438,8 @@
       "url": "https://github.com/OAI/OpenAPI-Specification",
       "description": "The OpenAPI Specification Repository",
       "language": "Markdown",
-      "stars": 31347,
-      "forks": 9138,
+      "stars": 31351,
+      "forks": 9140,
       "topics": [
         "apis",
         "oas",
@@ -8451,7 +8485,7 @@
       "description": "A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/AngelAuraMC/Amethyst-Android",
       "language": "Java",
       "stars": 9567,
-      "forks": 2745,
+      "forks": 2750,
       "topics": [
         "minecraft",
         "minecraft-launcher"
@@ -8470,8 +8504,8 @@
       "url": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS",
       "description": "A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/AngelAuraMC/Amethyst-iOS",
       "language": "Objective-C",
-      "stars": 3300,
-      "forks": 1644,
+      "stars": 3299,
+      "forks": 1650,
       "topics": [
         "ios-app",
         "minecraft",
@@ -8564,8 +8598,8 @@
       "url": "https://github.com/Tencent/wcdb",
       "description": "WCDB is a cross-platform database framework developed by WeChat.",
       "language": "C",
-      "stars": 11667,
-      "forks": 1502,
+      "stars": 11672,
+      "forks": 1503,
       "topics": [
         "android",
         "database",
@@ -8604,7 +8638,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2014-03-23T10:40:11Z",
-      "pushed_at": "2026-12-05T15:10:51Z",
+      "pushed_at": "2026-12-08T06:11:10Z",
       "starred_at": "2023-08-13T14:39:45Z"
     },
     {
@@ -8687,7 +8721,7 @@
       "url": "https://github.com/Visualize-ML/Book4_Power-of-Matrix",
       "description": "Book_4_《矩阵力量》 |   鸢尾花书：从加减乘除到机器学习；上架！",
       "language": "Jupyter Notebook",
-      "stars": 10197,
+      "stars": 10198,
       "forks": 1623,
       "topics": [
         "linear",
@@ -8711,8 +8745,8 @@
       "url": "https://github.com/microsoft/ML-For-Beginners",
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
-      "stars": 92658,
-      "forks": 23025,
+      "stars": 92669,
+      "forks": 23033,
       "topics": [
         "data-science",
         "education",
@@ -8742,7 +8776,7 @@
       "description": "Extension for React/Javascript snippets with search supporting ES7+ and babel features",
       "language": "TypeScript",
       "stars": 1867,
-      "forks": 441,
+      "forks": 440,
       "topics": [
         "babel-features",
         "customizable",
@@ -8765,7 +8799,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2017-06-07T18:52:04Z",
-      "pushed_at": "2026-08-03T10:06:10Z",
+      "pushed_at": "2026-12-07T21:09:15Z",
       "starred_at": "2023-07-08T06:05:26Z"
     },
     {
@@ -8775,8 +8809,8 @@
       "url": "https://github.com/expo/expo",
       "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
       "language": "TypeScript",
-      "stars": 54037,
-      "forks": 15460,
+      "stars": 54057,
+      "forks": 15476,
       "topics": [
         "android",
         "app-framework",
@@ -8799,7 +8833,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-08-15T17:14:25Z",
-      "pushed_at": "2026-12-07T01:35:39Z",
+      "pushed_at": "2026-12-08T06:07:46Z",
       "starred_at": "2023-07-07T01:22:51Z"
     },
     {
@@ -8809,7 +8843,7 @@
       "url": "https://github.com/AntonOsika/gpt-engineer",
       "description": "CLI platform to experiment with codegen. Precursor to: https://lovable.dev",
       "language": "Python",
-      "stars": 54921,
+      "stars": 54919,
       "forks": 7245,
       "topics": [
         "ai",
@@ -8837,7 +8871,7 @@
       "url": "https://github.com/nova-video-player/aos-AVP",
       "description": "NOVA opeN sOurce Video plAyer: main repository to build them all",
       "language": "HTML",
-      "stars": 4869,
+      "stars": 4870,
       "forks": 293,
       "topics": [
         "android",
@@ -8851,7 +8885,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-05-15T11:59:08Z",
-      "pushed_at": "2026-12-06T17:47:01Z",
+      "pushed_at": "2026-12-07T21:38:30Z",
       "starred_at": "2023-06-20T00:07:48Z"
     },
     {
@@ -8861,8 +8895,8 @@
       "url": "https://github.com/dandavison/delta",
       "description": "A syntax-highlighting interface for git, diff, blame, and grep/ripgrep",
       "language": "Rust",
-      "stars": 33116,
-      "forks": 786,
+      "stars": 33151,
+      "forks": 743,
       "topics": [
         "color-themes",
         "delta",
@@ -8878,7 +8912,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2019-06-24T15:00:13Z",
-      "pushed_at": "2026-12-07T00:22:45Z",
+      "pushed_at": "2026-12-07T04:03:22Z",
       "starred_at": "2023-06-13T01:35:04Z"
     },
     {
@@ -8888,8 +8922,8 @@
       "url": "https://github.com/FFmpeg/FFmpeg",
       "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
       "language": "C",
-      "stars": 69031,
-      "forks": 14888,
+      "stars": 69096,
+      "forks": 14908,
       "topics": [
         "audio",
         "c",
@@ -8911,7 +8945,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2011-04-14T14:12:38Z",
-      "pushed_at": "2026-12-06T20:41:32Z",
+      "pushed_at": "2026-12-08T04:21:00Z",
       "starred_at": "2023-06-13T01:31:52Z"
     },
     {
@@ -8921,8 +8955,8 @@
       "url": "https://github.com/apple/foundationdb",
       "description": "FoundationDB - the open source, distributed, transactional key-value store",
       "language": "C++",
-      "stars": 16896,
-      "forks": 1606,
+      "stars": 16905,
+      "forks": 1608,
       "topics": [
         "acid",
         "distributed-database",
@@ -8934,7 +8968,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2017-12-14T01:40:42Z",
-      "pushed_at": "2026-12-05T08:31:05Z",
+      "pushed_at": "2026-12-08T05:36:10Z",
       "starred_at": "2023-06-13T01:29:09Z"
     },
     {
@@ -8945,13 +8979,13 @@
       "description": "A set of Swift libraries for parsing, inspecting, generating, and transforming Swift source code.",
       "language": "Swift",
       "stars": 3728,
-      "forks": 565,
+      "forks": 567,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2018-07-31T23:19:58Z",
-      "pushed_at": "2026-12-06T09:59:02Z",
+      "pushed_at": "2026-12-08T03:00:06Z",
       "starred_at": "2023-06-13T01:25:45Z"
     },
     {
@@ -8961,8 +8995,8 @@
       "url": "https://github.com/apple/swift-openapi-generator",
       "description": "Generate Swift client and server code from an OpenAPI document.",
       "language": "Swift",
-      "stars": 2020,
-      "forks": 198,
+      "stars": 2019,
+      "forks": 199,
       "topics": [
         "ios-swift",
         "openapi",
@@ -8985,8 +9019,8 @@
       "url": "https://github.com/EhPanda-Team/EhPanda",
       "description": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA.",
       "language": "Swift",
-      "stars": 4094,
-      "forks": 266,
+      "stars": 4095,
+      "forks": 267,
       "topics": [
         "doujinshi",
         "ehviewer",
@@ -8997,7 +9031,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2020-10-28T14:32:59Z",
-      "pushed_at": "2026-12-07T00:30:02Z",
+      "pushed_at": "2026-12-08T06:27:38Z",
       "starred_at": "2023-06-05T01:35:06Z"
     },
     {
@@ -9039,7 +9073,7 @@
       "url": "https://github.com/wikimedia/wikipedia-ios",
       "description": "📱The official Wikipedia iOS app.",
       "language": "Swift",
-      "stars": 3486,
+      "stars": 3487,
       "forks": 953,
       "topics": [
         "objective-c",
@@ -9050,7 +9084,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2013-10-25T14:36:56Z",
-      "pushed_at": "2026-12-04T23:56:51Z",
+      "pushed_at": "2026-12-08T00:10:37Z",
       "starred_at": "2023-05-31T01:30:52Z"
     },
     {
@@ -9060,8 +9094,8 @@
       "url": "https://github.com/rust-lang/book",
       "description": "The Rust Programming Language",
       "language": "Rust",
-      "stars": 18694,
-      "forks": 4208,
+      "stars": 18700,
+      "forks": 4209,
       "topics": [
         "book",
         "mdbook",
@@ -9099,7 +9133,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2020-07-08T15:21:05Z",
-      "pushed_at": "2026-12-06T17:14:00Z",
+      "pushed_at": "2026-12-08T05:17:33Z",
       "starred_at": "2023-05-29T03:22:00Z"
     },
     {
@@ -9126,8 +9160,8 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 91717,
-      "forks": 39717,
+      "stars": 92132,
+      "forks": 39887,
       "topics": [
         "bitcoin",
         "c-plus-plus",
@@ -9139,7 +9173,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2010-12-19T15:16:43Z",
-      "pushed_at": "2026-12-06T12:50:40Z",
+      "pushed_at": "2026-12-07T20:34:08Z",
       "starred_at": "2023-05-26T02:40:40Z"
     },
     {
@@ -9149,8 +9183,8 @@
       "url": "https://github.com/react/react",
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 252482,
-      "forks": 52136,
+      "stars": 252511,
+      "forks": 52140,
       "topics": [
         "declarative",
         "frontend",
@@ -9163,7 +9197,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2013-05-24T16:15:54Z",
-      "pushed_at": "2026-12-06T21:23:00Z",
+      "pushed_at": "2026-12-07T22:03:18Z",
       "starred_at": "2023-05-25T02:06:58Z"
     },
     {
@@ -9173,8 +9207,8 @@
       "url": "https://github.com/eslint/eslint",
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
-      "stars": 27697,
-      "forks": 5228,
+      "stars": 27708,
+      "forks": 5229,
       "topics": [
         "ecmascript",
         "eslint",
@@ -9186,7 +9220,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2013-06-29T23:59:48Z",
-      "pushed_at": "2026-12-07T00:08:46Z",
+      "pushed_at": "2026-12-08T03:57:00Z",
       "starred_at": "2023-05-25T02:06:36Z"
     },
     {
@@ -9196,8 +9230,8 @@
       "url": "https://github.com/vercel/next.js",
       "description": "The React Framework",
       "language": "JavaScript",
-      "stars": 143979,
-      "forks": 32683,
+      "stars": 144035,
+      "forks": 32682,
       "topics": [
         "blog",
         "browser",
@@ -9218,7 +9252,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-10-05T23:32:51Z",
-      "pushed_at": "2026-12-07T00:34:32Z",
+      "pushed_at": "2026-12-08T03:38:30Z",
       "starred_at": "2023-05-25T02:05:52Z"
     },
     {
@@ -9235,7 +9269,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2016-09-02T00:51:55Z",
-      "pushed_at": "2026-12-04T21:40:19Z",
+      "pushed_at": "2026-12-07T19:36:41Z",
       "starred_at": "2023-05-25T01:42:31Z"
     },
     {
@@ -9267,7 +9301,7 @@
       "url": "https://github.com/leonardomso/33-js-concepts",
       "description": "📜 33 JavaScript concepts every developer should know.",
       "language": "JavaScript",
-      "stars": 66533,
+      "stars": 66534,
       "forks": 9109,
       "topics": [
         "angular",
@@ -9298,8 +9332,8 @@
       "url": "https://github.com/electron/electron",
       "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
-      "stars": 124344,
-      "forks": 17944,
+      "stars": 124367,
+      "forks": 17957,
       "topics": [
         "c-plus-plus",
         "chrome",
@@ -9315,7 +9349,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2013-04-12T01:47:36Z",
-      "pushed_at": "2026-12-07T00:52:08Z",
+      "pushed_at": "2026-12-08T05:34:54Z",
       "starred_at": "2023-05-24T01:54:48Z"
     },
     {
@@ -9325,7 +9359,7 @@
       "url": "https://github.com/Swinject/Swinject",
       "description": "Dependency injection framework for Swift with iOS/macOS/Linux",
       "language": "Swift",
-      "stars": 6706,
+      "stars": 6707,
       "forks": 539,
       "topics": [
         "dependency-injection",
@@ -9401,7 +9435,7 @@
       "url": "https://github.com/kean/Nuke",
       "description": "Image loading system",
       "language": "Swift",
-      "stars": 8702,
+      "stars": 8701,
       "forks": 577,
       "topics": [
         "cache",
@@ -9425,14 +9459,14 @@
       "url": "https://github.com/torvalds/linux",
       "description": "Linux kernel source tree",
       "language": "C",
-      "stars": 257553,
-      "forks": 67171,
+      "stars": 257692,
+      "forks": 67194,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2011-09-04T22:48:12Z",
-      "pushed_at": "2026-12-06T22:40:18Z",
+      "pushed_at": "2026-12-07T21:11:56Z",
       "starred_at": "2023-05-19T01:51:58Z"
     },
     {
@@ -9442,8 +9476,8 @@
       "url": "https://github.com/microsoft/semantic-kernel",
       "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
       "language": "C#",
-      "stars": 28844,
-      "forks": 4911,
+      "stars": 28854,
+      "forks": 4912,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -9455,7 +9489,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2023-02-27T17:39:42Z",
-      "pushed_at": "2026-12-04T20:16:11Z",
+      "pushed_at": "2026-12-07T22:25:33Z",
       "starred_at": "2023-05-16T02:22:01Z"
     },
     {
@@ -9484,7 +9518,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2017-10-23T20:23:47Z",
-      "pushed_at": "2026-12-04T16:40:33Z",
+      "pushed_at": "2026-12-07T18:20:12Z",
       "starred_at": "2023-05-15T14:01:23Z"
     },
     {
@@ -9495,7 +9529,7 @@
       "description": "iOS & OSX Syntax Highlighter.",
       "language": "Swift",
       "stars": 1870,
-      "forks": 321,
+      "forks": 307,
       "topics": [
         "highlight",
         "ios",
@@ -9519,8 +9553,8 @@
       "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
       "description": "本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。",
       "language": "JavaScript",
-      "stars": 36174,
-      "forks": 5815,
+      "stars": 36178,
+      "forks": 5814,
       "topics": [
         "rtfm",
         "stfw",
@@ -9540,7 +9574,7 @@
       "url": "https://github.com/SnapKit/SnapKit",
       "description": "A Swift Autolayout DSL for iOS & OS X",
       "language": "Swift",
-      "stars": 20340,
+      "stars": 20339,
       "forks": 2041,
       "topics": [
         "auto",
@@ -9591,8 +9625,8 @@
       "url": "https://github.com/krahets/hello-algo",
       "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
       "language": "Python",
-      "stars": 133142,
-      "forks": 15645,
+      "stars": 133181,
+      "forks": 15648,
       "topics": [
         "algo",
         "algorithm",
@@ -9620,7 +9654,7 @@
       "url": "https://github.com/discord/discord-api-docs",
       "description": "Official Discord Developer Docs",
       "language": "MDX",
-      "stars": 6544,
+      "stars": 6546,
       "forks": 1395,
       "topics": [
         "discord",
@@ -9632,7 +9666,7 @@
       "fork": false,
       "license": "CC-BY-SA-4.0",
       "created_at": "2016-03-29T17:11:53Z",
-      "pushed_at": "2026-12-05T18:31:22Z",
+      "pushed_at": "2026-12-07T22:39:23Z",
       "starred_at": "2023-04-28T11:34:33Z"
     },
     {
@@ -9642,14 +9676,14 @@
       "url": "https://github.com/swiftlang/swift-foundation",
       "description": "The Foundation project",
       "language": "Swift",
-      "stars": 2695,
-      "forks": 295,
+      "stars": 2694,
+      "forks": 297,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2023-01-19T19:22:40Z",
-      "pushed_at": "2026-12-06T09:57:27Z",
+      "pushed_at": "2026-12-08T02:58:30Z",
       "starred_at": "2023-04-27T03:05:00Z"
     },
     {
@@ -9659,8 +9693,8 @@
       "url": "https://github.com/pointfreeco/swift-composable-architecture",
       "description": "A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.",
       "language": "Swift",
-      "stars": 15043,
-      "forks": 1686,
+      "stars": 15044,
+      "forks": 1687,
       "topics": [
         "architecture",
         "composition",
@@ -9707,7 +9741,7 @@
       "url": "https://github.com/OpenEmu/OpenEmu",
       "description": "🕹 Retro video game emulation for macOS",
       "language": "Swift",
-      "stars": 17890,
+      "stars": 17892,
       "forks": 1367,
       "topics": [
         "emulation",
@@ -9731,8 +9765,8 @@
       "url": "https://github.com/groue/GRDB.swift",
       "description": "A toolkit for SQLite databases, with a focus on application development",
       "language": "Swift",
-      "stars": 8771,
-      "forks": 1129,
+      "stars": 8772,
+      "forks": 1131,
       "topics": [
         "database",
         "database-observation",
@@ -9747,7 +9781,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2015-06-30T11:17:06Z",
-      "pushed_at": "2026-12-06T16:56:44Z",
+      "pushed_at": "2026-12-07T15:10:13Z",
       "starred_at": "2023-04-25T01:55:58Z"
     },
     {
@@ -9876,7 +9910,7 @@
       "url": "https://github.com/Tencent/libpag",
       "description": "The official rendering library for PAG (Portable Animated Graphics) files that renders After Effects animations natively across multiple platforms.",
       "language": "C++",
-      "stars": 5828,
+      "stars": 5829,
       "forks": 537,
       "topics": [
         "after-effects",
@@ -9889,7 +9923,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2020-09-22T04:32:20Z",
-      "pushed_at": "2026-12-06T15:24:52Z",
+      "pushed_at": "2026-12-08T06:23:56Z",
       "starred_at": "2023-04-14T01:20:37Z"
     },
     {
@@ -9923,7 +9957,7 @@
       "url": "https://github.com/plutinosoft/Platinum",
       "description": "UPnP SDK",
       "language": "C++",
-      "stars": 525,
+      "stars": 524,
       "forks": 147,
       "topics": [],
       "archived": false,
@@ -9940,7 +9974,7 @@
       "url": "https://github.com/swiftlang/swiftly",
       "description": "A Swift toolchain installer and manager, written in Swift.",
       "language": "Swift",
-      "stars": 984,
+      "stars": 983,
       "forks": 93,
       "topics": [
         "swift",
@@ -9995,7 +10029,7 @@
       "description": "The home of Raspberry Pi Imager, a user-friendly tool for creating bootable media for Raspberry Pi devices.",
       "language": "C++",
       "stars": 2691,
-      "forks": 476,
+      "forks": 477,
       "topics": [
         "raspberry-pi",
         "raspberry-pi-1",
@@ -10015,7 +10049,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2019-09-30T12:49:05Z",
-      "pushed_at": "2026-12-04T17:46:38Z",
+      "pushed_at": "2026-12-07T17:25:44Z",
       "starred_at": "2023-04-02T10:26:57Z"
     },
     {
@@ -10048,7 +10082,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2020-04-26T07:16:14Z",
-      "pushed_at": "2026-12-06T18:21:47Z",
+      "pushed_at": "2026-12-07T15:13:56Z",
       "starred_at": "2023-03-31T02:35:10Z"
     },
     {
@@ -10161,7 +10195,7 @@
       "description": "Runtime introspection and unit testing of SwiftUI views",
       "language": "Swift",
       "stars": 2644,
-      "forks": 195,
+      "forks": 196,
       "topics": [
         "best-practices",
         "runtime-typechecking",
@@ -10202,7 +10236,7 @@
       "url": "https://github.com/apple/swift-numerics",
       "description": "Advanced mathematical types and functions for Swift",
       "language": "Swift",
-      "stars": 1882,
+      "stars": 1881,
       "forks": 194,
       "topics": [
         "complex",
@@ -10272,7 +10306,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2021-07-19T16:39:16Z",
-      "pushed_at": "2026-12-06T09:59:21Z",
+      "pushed_at": "2026-12-08T03:00:25Z",
       "starred_at": "2023-03-08T02:14:40Z"
     },
     {
@@ -10282,14 +10316,14 @@
       "url": "https://github.com/llvm/llvm-project",
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
-      "stars": 41730,
-      "forks": 20009,
+      "stars": 41741,
+      "forks": 20033,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2016-12-07T09:39:33Z",
-      "pushed_at": "2026-12-07T01:32:03Z",
+      "pushed_at": "2026-12-08T06:39:53Z",
       "starred_at": "2023-03-08T02:12:48Z"
     },
     {
@@ -10299,14 +10333,14 @@
       "url": "https://github.com/swiftlang/swift-evolution",
       "description": "This maintains proposals for changes and user-visible enhancements to the Swift Programming Language.",
       "language": "Markdown",
-      "stars": 15890,
+      "stars": 15892,
       "forks": 2485,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2015-11-03T21:49:37Z",
-      "pushed_at": "2026-12-04T20:38:12Z",
+      "pushed_at": "2026-12-07T22:51:32Z",
       "starred_at": "2023-03-08T02:04:39Z"
     },
     {
@@ -10316,7 +10350,7 @@
       "url": "https://github.com/vapor/fluent",
       "description": "Vapor ORM (queries, models, and relations) for NoSQL and SQL databases",
       "language": "Swift",
-      "stars": 1419,
+      "stars": 1418,
       "forks": 177,
       "topics": [
         "database",
@@ -10343,8 +10377,8 @@
       "url": "https://github.com/yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 213452,
-      "forks": 18971,
+      "stars": 213767,
+      "forks": 19016,
       "topics": [
         "cli",
         "downloader",
@@ -10358,7 +10392,7 @@
       "fork": false,
       "license": "Unlicense",
       "created_at": "2020-10-26T04:22:55Z",
-      "pushed_at": "2026-12-06T23:03:52Z",
+      "pushed_at": "2026-12-08T06:44:04Z",
       "starred_at": "2023-03-07T10:48:25Z"
     },
     {
@@ -10387,7 +10421,7 @@
       "url": "https://github.com/SwiftPackageIndex/SwiftPackageIndex-Server",
       "description": "The Swift Package Index is the place to find and explore Swift packages",
       "language": "Swift",
-      "stars": 704,
+      "stars": 703,
       "forks": 64,
       "topics": [
         "server-side-swift",
@@ -10399,7 +10433,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2020-03-09T12:46:40Z",
-      "pushed_at": "2026-12-06T12:34:53Z",
+      "pushed_at": "2026-12-08T05:58:31Z",
       "starred_at": "2023-03-07T00:49:51Z"
     },
     {
@@ -10438,7 +10472,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2022-02-11T19:56:01Z",
-      "pushed_at": "2026-12-06T14:28:49Z",
+      "pushed_at": "2026-12-08T02:43:24Z",
       "starred_at": "2023-03-06T02:03:32Z"
     },
     {
@@ -10448,8 +10482,8 @@
       "url": "https://github.com/vim/vim",
       "description": "The official Vim repository",
       "language": "Vim Script",
-      "stars": 41431,
-      "forks": 6249,
+      "stars": 41427,
+      "forks": 6250,
       "topics": [
         "c",
         "cross-platform",
@@ -10460,7 +10494,7 @@
       "fork": false,
       "license": "Vim",
       "created_at": "2015-08-18T21:03:56Z",
-      "pushed_at": "2026-12-06T20:59:44Z",
+      "pushed_at": "2026-12-07T21:11:54Z",
       "starred_at": "2023-03-06T01:42:44Z"
     },
     {
@@ -10470,7 +10504,7 @@
       "url": "https://github.com/apple/swift-log",
       "description": "A Logging API for Swift",
       "language": "Swift",
-      "stars": 4064,
+      "stars": 4063,
       "forks": 360,
       "topics": [
         "logging",
@@ -10490,8 +10524,8 @@
       "url": "https://github.com/nalexn/clean-architecture-swiftui",
       "description": "SwiftUI sample app using Clean Architecture. Examples of working with SwiftData persistence, networking, dependency injection, unit testing, and more.",
       "language": "Swift",
-      "stars": 6607,
-      "forks": 827,
+      "stars": 6608,
+      "forks": 828,
       "topics": [
         "architecture",
         "clean-architecture",
@@ -10556,8 +10590,8 @@
       "url": "https://github.com/twostraws/HackingWithSwift",
       "description": "The project source code for Hacking with iOS.",
       "language": "Swift",
-      "stars": 6399,
-      "forks": 3212,
+      "stars": 6400,
+      "forks": 3211,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -10573,7 +10607,7 @@
       "url": "https://github.com/kodecocodes/swift-algorithm-club",
       "description": "Algorithms and data structures in Swift, with explanations!",
       "language": "Swift",
-      "stars": 29041,
+      "stars": 29040,
       "forks": 4915,
       "topics": [
         "algorithms",
@@ -10611,8 +10645,8 @@
       "url": "https://github.com/LuckPerms/LuckPerms",
       "description": "A permissions plugin for Minecraft servers.",
       "language": "Java",
-      "stars": 2330,
-      "forks": 712,
+      "stars": 2331,
+      "forks": 707,
       "topics": [
         "bukkit",
         "bungeecord",
@@ -10688,7 +10722,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2010-09-28T08:11:57Z",
-      "pushed_at": "2026-11-30T02:51:02Z",
+      "pushed_at": "2026-12-08T06:37:30Z",
       "starred_at": "2023-03-03T01:49:41Z"
     },
     {
@@ -10731,7 +10765,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2019-05-14T07:20:31Z",
-      "pushed_at": "2026-12-06T20:56:41Z",
+      "pushed_at": "2026-12-08T06:35:23Z",
       "starred_at": "2023-03-02T01:03:36Z"
     },
     {
@@ -10741,8 +10775,8 @@
       "url": "https://github.com/Tencent/lemon-cleaner",
       "description": "腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。",
       "language": "Objective-C",
-      "stars": 6385,
-      "forks": 798,
+      "stars": 6387,
+      "forks": 799,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -10808,8 +10842,8 @@
       "url": "https://github.com/swiftlang/vscode-swift",
       "description": "Visual Studio Code Extension for Swift",
       "language": "TypeScript",
-      "stars": 1074,
-      "forks": 127,
+      "stars": 1075,
+      "forks": 128,
       "topics": [
         "swift",
         "vscode",
@@ -10870,8 +10904,8 @@
       "url": "https://github.com/CodeEditApp/CodeEdit",
       "description": "📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.",
       "language": "Swift",
-      "stars": 23144,
-      "forks": 1200,
+      "stars": 23142,
+      "forks": 1201,
       "topics": [
         "app",
         "appkit",
@@ -10903,8 +10937,8 @@
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
       "language": "Go",
-      "stars": 47557,
-      "forks": 9524,
+      "stars": 47598,
+      "forks": 9492,
       "topics": [
         "cli",
         "git",
@@ -10915,7 +10949,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2019-10-03T15:24:53Z",
-      "pushed_at": "2026-12-06T21:36:21Z",
+      "pushed_at": "2026-12-08T03:00:28Z",
       "starred_at": "2023-02-15T01:59:59Z"
     },
     {
@@ -10925,8 +10959,8 @@
       "url": "https://github.com/Z4nzu/hackingtool",
       "description": "ALL IN ONE Hacking Tool For Hackers",
       "language": "Python",
-      "stars": 82390,
-      "forks": 9287,
+      "stars": 82422,
+      "forks": 9289,
       "topics": [
         "ai-all-in-one-hackingtool",
         "ai-hacking",
@@ -11005,7 +11039,7 @@
       "url": "https://github.com/gonzalezreal/swift-markdown-ui",
       "description": "Maintenance mode — new development in Textual: https://github.com/gonzalezreal/textual",
       "language": "Swift",
-      "stars": 3943,
+      "stars": 3942,
       "forks": 559,
       "topics": [
         "cmark",
@@ -11079,8 +11113,8 @@
       "url": "https://github.com/jlevy/the-art-of-command-line",
       "description": "Master the command line, in one page",
       "language": "",
-      "stars": 162903,
-      "forks": 14852,
+      "stars": 162910,
+      "forks": 14854,
       "topics": [
         "bash",
         "documentation",
@@ -11103,7 +11137,7 @@
       "url": "https://github.com/WerWolv/ImHex",
       "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
       "language": "C++",
-      "stars": 56212,
+      "stars": 56225,
       "forks": 2664,
       "topics": [
         "analyzer",
@@ -11131,7 +11165,7 @@
       "fork": false,
       "license": "GPL-2.0",
       "created_at": "2020-11-10T14:27:00Z",
-      "pushed_at": "2026-12-07T00:32:05Z",
+      "pushed_at": "2026-12-08T03:01:40Z",
       "starred_at": "2023-01-13T01:35:43Z"
     },
     {
@@ -11158,8 +11192,8 @@
       "url": "https://github.com/swiftlang/swift-book",
       "description": "The Swift Programming Language book",
       "language": "Markdown",
-      "stars": 2021,
-      "forks": 242,
+      "stars": 2020,
+      "forks": 243,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -11175,7 +11209,7 @@
       "url": "https://github.com/pointfreeco/pointfreeco",
       "description": "🎬 The source for www.pointfree.co, a hub for advanced Swift programming.",
       "language": "Swift",
-      "stars": 1161,
+      "stars": 1160,
       "forks": 110,
       "topics": [
         "education",
@@ -11188,7 +11222,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2017-09-09T14:02:08Z",
-      "pushed_at": "2026-12-06T21:27:53Z",
+      "pushed_at": "2026-12-08T01:00:07Z",
       "starred_at": "2023-01-13T01:25:35Z"
     },
     {
@@ -11219,7 +11253,7 @@
       "url": "https://github.com/ochococo/Design-Patterns-In-Swift",
       "description": "📖 Design Patterns implemented in Swift 5.0",
       "language": "Swift",
-      "stars": 15228,
+      "stars": 15226,
       "forks": 1722,
       "topics": [
         "computer-science",
@@ -11245,7 +11279,7 @@
       "description": "🎨 The most popular skin plugin for Minecraft",
       "language": "Java",
       "stars": 720,
-      "forks": 215,
+      "forks": 214,
       "topics": [
         "bungeecord-plugin",
         "minecraft",
@@ -11286,8 +11320,8 @@
       "url": "https://github.com/rathena/rathena",
       "description": "rAthena is an open-source cross-platform MMORPG server.",
       "language": "C++",
-      "stars": 3689,
-      "forks": 2835,
+      "stars": 3691,
+      "forks": 2836,
       "topics": [
         "c-plus-plus",
         "education",
@@ -11384,7 +11418,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2014-10-01T17:12:53Z",
-      "pushed_at": "2026-12-03T23:37:58Z",
+      "pushed_at": "2026-12-07T23:03:44Z",
       "starred_at": "2022-12-01T23:56:37Z"
     },
     {
@@ -11395,7 +11429,7 @@
       "description": "WebSocket client library built on SwiftNIO",
       "language": "Swift",
       "stars": 312,
-      "forks": 87,
+      "forks": 88,
       "topics": [
         "server-side-swift",
         "spm",
@@ -11436,8 +11470,8 @@
       "url": "https://github.com/krzysztofzablocki/Inject",
       "description": "Hot Reloading for Swift applications!",
       "language": "Swift",
-      "stars": 3500,
-      "forks": 150,
+      "stars": 3501,
+      "forks": 151,
       "topics": [
         "hot-reload",
         "ios",
@@ -11458,7 +11492,7 @@
       "url": "https://github.com/apple/swift-algorithms",
       "description": "Commonly used sequence and collection algorithms for Swift",
       "language": "Swift",
-      "stars": 6343,
+      "stars": 6342,
       "forks": 491,
       "topics": [
         "algorithm",
@@ -11479,7 +11513,7 @@
       "url": "https://github.com/apple/swift-async-algorithms",
       "description": "Async Algorithms for Swift",
       "language": "Swift",
-      "stars": 3719,
+      "stars": 3718,
       "forks": 241,
       "topics": [
         "swift"
@@ -11498,7 +11532,7 @@
       "url": "https://github.com/utmapp/UTM",
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
-      "stars": 37202,
+      "stars": 37233,
       "forks": 1941,
       "topics": [
         "apple",
@@ -11525,7 +11559,7 @@
       "url": "https://github.com/SwifterSwift/SwifterSwift",
       "description": "A handy collection of more than 500 native Swift extensions to boost your productivity.",
       "language": "Swift",
-      "stars": 15288,
+      "stars": 15292,
       "forks": 1659,
       "topics": [
         "awesome",
@@ -11563,8 +11597,8 @@
       "url": "https://github.com/blinksh/blink",
       "description": "Blink Mobile Shell for iOS (Mosh based)",
       "language": "Swift",
-      "stars": 7034,
-      "forks": 772,
+      "stars": 7038,
+      "forks": 773,
       "topics": [
         "ios",
         "ipad",
@@ -11593,7 +11627,7 @@
       "description": "Commonly used data structures for Swift",
       "language": "Swift",
       "stars": 4563,
-      "forks": 443,
+      "forks": 444,
       "topics": [
         "collection",
         "container",
@@ -11619,7 +11653,7 @@
       "url": "https://github.com/adepierre/Botcraft",
       "description": "Botcraft is a cross-platform C++ library to create bots that connect and interact with Minecraft servers with (optional) integrated OpenGL renderer",
       "language": "C++",
-      "stars": 646,
+      "stars": 647,
       "forks": 64,
       "topics": [
         "bot",
@@ -11663,14 +11697,14 @@
       "url": "https://github.com/ruanyf/weekly",
       "description": "科技爱好者周刊，每周五发布",
       "language": "",
-      "stars": 109410,
-      "forks": 4609,
+      "stars": 109492,
+      "forks": 4610,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "",
       "created_at": "2018-10-13T12:36:07Z",
-      "pushed_at": "2026-12-04T14:21:48Z",
+      "pushed_at": "2026-12-08T00:43:10Z",
       "starred_at": "2022-09-05T18:55:41Z"
     },
     {
@@ -11714,7 +11748,7 @@
       "url": "https://github.com/ExistentialAudio/BlackHole",
       "description": "BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.",
       "language": "C",
-      "stars": 20172,
+      "stars": 20177,
       "forks": 858,
       "topics": [
         "audio",
@@ -11737,7 +11771,7 @@
       "url": "https://github.com/github/codeql",
       "description": "CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security",
       "language": "CodeQL",
-      "stars": 10455,
+      "stars": 10466,
       "forks": 2171,
       "topics": [
         "codeql",
@@ -11750,7 +11784,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2018-07-31T16:35:51Z",
-      "pushed_at": "2026-12-04T19:22:51Z",
+      "pushed_at": "2026-12-07T20:50:41Z",
       "starred_at": "2022-08-08T02:48:00Z"
     },
     {
@@ -11777,7 +11811,7 @@
       "url": "https://github.com/appsmithorg/appsmith",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
       "language": "TypeScript",
-      "stars": 41349,
+      "stars": 41352,
       "forks": 4870,
       "topics": [
         "admin-dashboard",
@@ -11805,7 +11839,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2020-06-30T04:07:36Z",
-      "pushed_at": "2026-12-05T15:51:23Z",
+      "pushed_at": "2026-12-08T06:05:40Z",
       "starred_at": "2022-06-25T17:52:23Z"
     },
     {
@@ -11859,8 +11893,8 @@
       "url": "https://github.com/onevcat/FengNiao",
       "description": "A command line tool for cleaning unused resources in Xcode.",
       "language": "Swift",
-      "stars": 3577,
-      "forks": 246,
+      "stars": 3578,
+      "forks": 247,
       "topics": [
         "cleanup",
         "command-line-tool",
@@ -11905,7 +11939,7 @@
       "url": "https://github.com/ChartsOrg/Charts",
       "description": "Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.",
       "language": "Swift",
-      "stars": 27961,
+      "stars": 27959,
       "forks": 5972,
       "topics": [],
       "archived": false,
@@ -11923,7 +11957,7 @@
       "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
       "language": "Swift",
       "stars": 8562,
-      "forks": 838,
+      "forks": 839,
       "topics": [
         "asynchronous-io",
         "event-driven",
@@ -11967,8 +12001,8 @@
       "url": "https://github.com/withfig/autocomplete",
       "description": "IDE-style autocomplete for your existing terminal & shell",
       "language": "TypeScript",
-      "stars": 25204,
-      "forks": 5389,
+      "stars": 25206,
+      "forks": 5388,
       "topics": [
         "autocomplete",
         "bash",
@@ -11997,8 +12031,8 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 459994,
-      "forks": 47382,
+      "stars": 460044,
+      "forks": 47388,
       "topics": [
         "careers",
         "certification",
@@ -12020,7 +12054,7 @@
       "fork": false,
       "license": "BSD-3-Clause",
       "created_at": "2014-12-24T17:49:19Z",
-      "pushed_at": "2026-12-05T20:02:43Z",
+      "pushed_at": "2026-12-08T06:23:41Z",
       "starred_at": "2022-01-24T09:03:02Z"
     },
     {
@@ -12030,8 +12064,8 @@
       "url": "https://github.com/ossu/computer-science",
       "description": "🎓 Path to a free self-taught education in Computer Science!",
       "language": "HTML",
-      "stars": 212304,
-      "forks": 26347,
+      "stars": 212366,
+      "forks": 26352,
       "topics": [
         "awesome-list",
         "computer-science",
@@ -12052,7 +12086,7 @@
       "url": "https://github.com/scinfu/SwiftSoup",
       "description": "SwiftSoup: Pure Swift HTML Parser, with best of DOM, CSS, and jquery (Supports Linux, iOS, Mac, tvOS, watchOS)",
       "language": "Swift",
-      "stars": 5148,
+      "stars": 5147,
       "forks": 412,
       "topics": [
         "dom",
@@ -12068,7 +12102,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-11-18T23:20:04Z",
-      "pushed_at": "2026-12-03T18:40:16Z",
+      "pushed_at": "2026-12-07T23:44:46Z",
       "starred_at": "2022-01-12T04:38:57Z"
     },
     {
@@ -12078,8 +12112,8 @@
       "url": "https://github.com/Lymphatus/caesium-image-compressor",
       "description": "Caesium is an image compression software that helps you store, send and share digital pictures, supporting JPG, PNG, WebP and TIFF formats.   You can quickly reduce the file size (and resolution, if you want) by preserving the overall quality of the image.",
       "language": "C++",
-      "stars": 6538,
-      "forks": 376,
+      "stars": 6540,
+      "forks": 377,
       "topics": [
         "caesium",
         "compression",
@@ -12144,8 +12178,8 @@
       "url": "https://github.com/realm/SwiftLint",
       "description": "A tool to enforce Swift style and conventions.",
       "language": "Swift",
-      "stars": 19814,
-      "forks": 2344,
+      "stars": 19815,
+      "forks": 2347,
       "topics": [
         "code-quality",
         "hacktoberfest",
@@ -12269,8 +12303,8 @@
       "url": "https://github.com/PrismarineJS/prismarine-web-client",
       "description": "Minecraft web client running in your browser",
       "language": "JavaScript",
-      "stars": 564,
-      "forks": 410,
+      "stars": 565,
+      "forks": 409,
       "topics": [
         "browser-game",
         "minecraft",
@@ -12316,7 +12350,7 @@
       "description": "The modern Essentials suite for Spigot and Paper.",
       "language": "Java",
       "stars": 2318,
-      "forks": 1140,
+      "forks": 1142,
       "topics": [
         "bukkit",
         "bukkit-plugin",
@@ -12342,7 +12376,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2015-04-15T01:20:08Z",
-      "pushed_at": "2026-12-06T04:09:31Z",
+      "pushed_at": "2026-12-07T07:23:28Z",
       "starred_at": "2021-08-10T12:00:06Z"
     },
     {
@@ -12409,7 +12443,7 @@
       "url": "https://github.com/ViaVersion/ViaBackwards",
       "description": "Allows older clients to connect to newer server versions for Minecraft servers.",
       "language": "Java",
-      "stars": 610,
+      "stars": 611,
       "forks": 153,
       "topics": [
         "bukkit",
@@ -12435,8 +12469,8 @@
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "language": "",
-      "stars": 343842,
-      "forks": 16070,
+      "stars": 344218,
+      "forks": 16086,
       "topics": [
         "awesome",
         "awesome-list",
@@ -12484,7 +12518,7 @@
       "fork": false,
       "license": "LGPL-3.0",
       "created_at": "2016-12-08T17:34:11Z",
-      "pushed_at": "2026-12-06T19:37:03Z",
+      "pushed_at": "2026-12-07T16:28:25Z",
       "starred_at": "2021-07-05T09:24:22Z"
     },
     {
@@ -12511,7 +12545,7 @@
       "url": "https://github.com/trimstray/test-your-sysadmin-skills",
       "description": "A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge and skills in different fields with these Q/A.",
       "language": "",
-      "stars": 11913,
+      "stars": 11914,
       "forks": 1737,
       "topics": [
         "answers",
@@ -12549,8 +12583,8 @@
       "url": "https://github.com/freefq/free",
       "description": "翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子",
       "language": "",
-      "stars": 43703,
-      "forks": 5640,
+      "stars": 43724,
+      "forks": 5641,
       "topics": [
         "bulink",
         "fanqiang",
@@ -12577,7 +12611,7 @@
       "url": "https://github.com/Luohuayu/CatServer",
       "description": "高性能和高兼容性的1.12.2/1.16.5/1.18.2版本Forge+Bukkit+Spigot服务端 (A high performance and high compatibility 1.12.2/1.16.5/1.18.2 version Forge+Bukkit+Spigot server)",
       "language": "Java",
-      "stars": 2054,
+      "stars": 2052,
       "forks": 204,
       "topics": [
         "bukkit",
@@ -12606,7 +12640,7 @@
       "description": "Allows of newer clients to connect to older server versions for Minecraft servers.",
       "language": "Java",
       "stars": 1656,
-      "forks": 362,
+      "forks": 361,
       "topics": [
         "bukkit",
         "bungeecord",
@@ -12627,7 +12661,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2016-02-28T22:39:27Z",
-      "pushed_at": "2026-12-05T18:30:54Z",
+      "pushed_at": "2026-12-07T09:23:13Z",
       "starred_at": "2021-06-23T05:12:24Z"
     },
     {
@@ -12673,8 +12707,8 @@
       "url": "https://github.com/MCSManager/MCSManager",
       "description": "Quick deployment, distributed, multi-user, modern management panel for Minecraft and Steam game servers  /  快速安装，分布式架构，多用户，现代化的 Minecraft 和 Steam 游戏服务器管理面板",
       "language": "TypeScript",
-      "stars": 5029,
-      "forks": 614,
+      "stars": 5027,
+      "forks": 612,
       "topics": [
         "docker",
         "mcsmanager",
@@ -12716,7 +12750,7 @@
       "url": "https://github.com/Awesome-HarmonyOS/HarmonyOS",
       "description": "A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。",
       "language": "C",
-      "stars": 20051,
+      "stars": 20052,
       "forks": 3248,
       "topics": [
         "architecture",
@@ -12761,7 +12795,7 @@
       "description": "Restore/upgrade firmware of iOS devices",
       "language": "C",
       "stars": 2051,
-      "forks": 524,
+      "forks": 526,
       "topics": [
         "c",
         "firmware",
@@ -12811,7 +12845,7 @@
       "url": "https://github.com/Instagram/IGListKit",
       "description": "A data-driven UICollectionView framework for building fast and flexible lists.",
       "language": "Objective-C",
-      "stars": 13093,
+      "stars": 13094,
       "forks": 1545,
       "topics": [
         "diffing",
@@ -12906,8 +12940,8 @@
       "url": "https://github.com/Textualize/rich",
       "description": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
       "language": "Python",
-      "stars": 58064,
-      "forks": 2698,
+      "stars": 58090,
+      "forks": 2655,
       "topics": [
         "ansi-colors",
         "emoji",
@@ -12974,7 +13008,7 @@
       "url": "https://github.com/onmyway133/PushNotifications",
       "description": "🐉 A macOS, Linux, Windows app to test push notifications on iOS and Android",
       "language": "JavaScript",
-      "stars": 2313,
+      "stars": 2314,
       "forks": 188,
       "topics": [
         "apn",
@@ -12997,8 +13031,8 @@
       "url": "https://github.com/GeyserMC/Geyser",
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
       "language": "Java",
-      "stars": 5987,
-      "forks": 983,
+      "stars": 5989,
+      "forks": 984,
       "topics": [
         "bedrock",
         "bedrock-edition",
@@ -13023,7 +13057,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2019-07-08T17:23:17Z",
-      "pushed_at": "2026-12-07T01:49:32Z",
+      "pushed_at": "2026-12-08T04:14:56Z",
       "starred_at": "2021-04-09T05:26:11Z"
     },
     {
@@ -13071,7 +13105,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2019-11-02T16:25:07Z",
-      "pushed_at": "2026-12-06T15:29:14Z",
+      "pushed_at": "2026-12-07T10:07:42Z",
       "starred_at": "2021-02-23T13:57:46Z"
     },
     {
@@ -13117,7 +13151,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2018-07-13T15:45:22Z",
-      "pushed_at": "2026-12-05T15:05:24Z",
+      "pushed_at": "2026-12-07T18:31:45Z",
       "starred_at": "2021-02-19T11:33:18Z"
     },
     {
@@ -13228,8 +13262,8 @@
       "url": "https://github.com/PaperMC/Paper",
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
-      "stars": 12854,
-      "forks": 3581,
+      "stars": 12855,
+      "forks": 3580,
       "topics": [
         "bukkit",
         "java",
@@ -13246,7 +13280,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2016-01-22T05:40:19Z",
-      "pushed_at": "2026-12-07T01:39:44Z",
+      "pushed_at": "2026-12-07T18:41:51Z",
       "starred_at": "2020-12-03T04:02:37Z"
     },
     {
@@ -13312,7 +13346,7 @@
       "url": "https://github.com/wangdoc/bash-tutorial",
       "description": "Bash 教程",
       "language": "Shell",
-      "stars": 4364,
+      "stars": 4363,
       "forks": 1023,
       "topics": [],
       "archived": false,
@@ -13329,8 +13363,8 @@
       "url": "https://github.com/fastlane/fastlane",
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
-      "stars": 42594,
-      "forks": 6072,
+      "stars": 42600,
+      "forks": 6068,
       "topics": [
         "android",
         "apps",
@@ -13347,7 +13381,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2014-12-02T17:00:38Z",
-      "pushed_at": "2026-12-06T22:26:36Z",
+      "pushed_at": "2026-12-07T20:42:56Z",
       "starred_at": "2020-04-23T17:23:07Z"
     },
     {
@@ -13442,8 +13476,8 @@
       "url": "https://github.com/MinecraftForge/MinecraftForge",
       "description": "Modifications to the Minecraft base files to assist in compatibility between mods. New Discord: https://discord.minecraftforge.net/",
       "language": "Java",
-      "stars": 7881,
-      "forks": 2821,
+      "stars": 7883,
+      "forks": 2820,
       "topics": [
         "forge",
         "java",
@@ -13454,7 +13488,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2012-01-30T01:35:01Z",
-      "pushed_at": "2026-11-18T21:09:14Z",
+      "pushed_at": "2026-12-07T19:44:01Z",
       "starred_at": "2019-12-05T14:07:10Z"
     },
     {
@@ -13464,8 +13498,8 @@
       "url": "https://github.com/gohugoio/hugo",
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
-      "stars": 90656,
-      "forks": 8574,
+      "stars": 90663,
+      "forks": 8543,
       "topics": [
         "blog-engine",
         "cms",
@@ -13479,7 +13513,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2013-07-04T15:26:26Z",
-      "pushed_at": "2026-12-06T18:04:58Z",
+      "pushed_at": "2026-12-07T17:41:08Z",
       "starred_at": "2019-10-22T04:55:38Z"
     },
     {
@@ -13543,8 +13577,8 @@
       "url": "https://github.com/ytdl-org/youtube-dl",
       "description": "Command-line program to download videos from YouTube.com and other video sites",
       "language": "Python",
-      "stars": 141733,
-      "forks": 10675,
+      "stars": 141739,
+      "forks": 10678,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -13585,7 +13619,7 @@
       "url": "https://github.com/tensorflow/swift",
       "description": "Swift for TensorFlow",
       "language": "Jupyter Notebook",
-      "stars": 6111,
+      "stars": 6112,
       "forks": 612,
       "topics": [
         "differentiable-programming",
@@ -13674,7 +13708,7 @@
       "url": "https://github.com/Hopson97/MineCraft-One-Week-Challenge",
       "description": "I challenged myself to see if I could create a voxel game (Minecraft-like) in just one week using C++ and OpenGL, and here is the result",
       "language": "C++",
-      "stars": 2752,
+      "stars": 2751,
       "forks": 369,
       "topics": [],
       "archived": false,
@@ -13757,8 +13791,8 @@
       "url": "https://github.com/ohmyzsh/ohmyzsh",
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
-      "stars": 191200,
-      "forks": 27040,
+      "stars": 191219,
+      "forks": 27031,
       "topics": [
         "cli",
         "cli-app",
@@ -13780,7 +13814,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2009-08-28T18:15:37Z",
-      "pushed_at": "2026-12-06T12:52:03Z",
+      "pushed_at": "2026-12-08T00:23:42Z",
       "starred_at": "2019-08-28T01:54:32Z"
     },
     {
@@ -13876,7 +13910,7 @@
       "description": "Appium Server in Desktop GUIs for Mac, Windows, and Linux",
       "language": "JavaScript",
       "stars": 4793,
-      "forks": 1296,
+      "forks": 1295,
       "topics": [
         "appium"
       ],
@@ -13918,7 +13952,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2015-06-01T22:52:29Z",
-      "pushed_at": "2025-08-26T17:04:25Z",
+      "pushed_at": "2026-12-07T17:55:07Z",
       "starred_at": "2019-08-07T05:58:49Z"
     },
     {
@@ -13945,8 +13979,8 @@
       "url": "https://github.com/pallets/click",
       "description": "Python composable command line interface toolkit",
       "language": "Python",
-      "stars": 17867,
-      "forks": 3196,
+      "stars": 17871,
+      "forks": 3268,
       "topics": [
         "cli",
         "click",
@@ -13967,8 +14001,8 @@
       "url": "https://github.com/kivy/kivy",
       "description": "Open source UI framework written in Python, running on Windows, Linux, macOS, Android and iOS",
       "language": "Python",
-      "stars": 19035,
-      "forks": 3151,
+      "stars": 19034,
+      "forks": 3152,
       "topics": [
         "android",
         "app",
@@ -13986,7 +14020,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2010-11-03T20:27:32Z",
-      "pushed_at": "2026-12-07T00:54:28Z",
+      "pushed_at": "2026-12-07T22:12:30Z",
       "starred_at": "2019-08-02T02:53:31Z"
     },
     {
@@ -14125,7 +14159,7 @@
       "url": "https://github.com/SwiftWebUI/SwiftWebUI",
       "description": "A demo implementation of SwiftUI for the Web",
       "language": "Swift",
-      "stars": 4271,
+      "stars": 4272,
       "forks": 161,
       "topics": [
         "swift-library",
@@ -14224,7 +14258,7 @@
       "description": "Self-contained Shadowsocks implementation in C with libuv, asynchronous DNS, and portable static builds for Linux, macOS, Windows, and FreeBSD.",
       "language": "C++",
       "stars": 16189,
-      "forks": 6175,
+      "forks": 6174,
       "topics": [
         "c",
         "shadowsocks"
@@ -14420,7 +14454,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2013-12-13T05:26:16Z",
-      "pushed_at": "2026-12-06T16:24:19Z",
+      "pushed_at": "2026-12-08T06:23:49Z",
       "starred_at": "2019-03-22T11:21:12Z"
     },
     {
@@ -14464,7 +14498,7 @@
       "url": "https://github.com/yeoman/yeoman",
       "description": "Yeoman - a set of tools for automating development workflow",
       "language": "",
-      "stars": 10100,
+      "stars": 10099,
       "forks": 722,
       "topics": [],
       "archived": false,
@@ -14549,8 +14583,8 @@
       "url": "https://github.com/shadowsocks/ShadowsocksX-NG",
       "description": "Shadowsocks GUI client for mac OS",
       "language": "Swift",
-      "stars": 32864,
-      "forks": 7683,
+      "stars": 32862,
+      "forks": 7682,
       "topics": [
         "hysteria2",
         "macos",
@@ -14623,8 +14657,8 @@
       "url": "https://github.com/protocolbuffers/protobuf",
       "description": "Protocol Buffers - Google's data interchange format",
       "language": "C++",
-      "stars": 72213,
-      "forks": 16383,
+      "stars": 72218,
+      "forks": 16384,
       "topics": [
         "marshalling",
         "protobuf",
@@ -14639,7 +14673,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2014-08-26T15:52:15Z",
-      "pushed_at": "2026-12-06T20:38:17Z",
+      "pushed_at": "2026-12-08T05:46:33Z",
       "starred_at": "2018-10-28T15:49:59Z"
     },
     {
@@ -14666,8 +14700,8 @@
       "url": "https://github.com/obsproject/obs-studio",
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
-      "stars": 80634,
-      "forks": 11498,
+      "stars": 80691,
+      "forks": 11517,
       "topics": [
         "c",
         "c-plus-plus",
@@ -14729,8 +14763,8 @@
       "url": "https://github.com/Carthage/Carthage",
       "description": "A simple, decentralized dependency manager for Cocoa",
       "language": "Swift",
-      "stars": 15146,
-      "forks": 1544,
+      "stars": 15147,
+      "forks": 1545,
       "topics": [
         "carthage",
         "cocoa",
@@ -14751,8 +14785,8 @@
       "url": "https://github.com/squidfunk/mkdocs-material",
       "description": "Documentation that simply works",
       "language": "Python",
-      "stars": 27659,
-      "forks": 4153,
+      "stars": 27664,
+      "forks": 4151,
       "topics": [
         "documentation",
         "framework",
@@ -14775,8 +14809,8 @@
       "url": "https://github.com/flutter/flutter",
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
-      "stars": 181647,
-      "forks": 31999,
+      "stars": 181682,
+      "forks": 31994,
       "topics": [
         "android",
         "app-framework",
@@ -14802,7 +14836,7 @@
       "fork": false,
       "license": "BSD-3-Clause",
       "created_at": "2015-03-06T22:54:58Z",
-      "pushed_at": "2026-12-07T01:35:40Z",
+      "pushed_at": "2026-12-08T06:24:09Z",
       "starred_at": "2018-08-02T15:46:10Z"
     },
     {
@@ -14870,7 +14904,7 @@
       "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
       "language": "Java",
       "stars": 11148,
-      "forks": 1299,
+      "forks": 1301,
       "topics": [
         "javafx",
         "minecraft",
@@ -14880,7 +14914,7 @@
       "fork": false,
       "license": "GPL-3.0",
       "created_at": "2015-06-22T08:06:03Z",
-      "pushed_at": "2026-12-05T11:38:31Z",
+      "pushed_at": "2026-12-07T14:31:14Z",
       "starred_at": "2018-07-21T16:12:29Z"
     },
     {
@@ -14890,8 +14924,8 @@
       "url": "https://github.com/vapor/vapor",
       "description": "💧 A server-side Swift HTTP web framework.",
       "language": "Swift",
-      "stars": 26227,
-      "forks": 1542,
+      "stars": 26226,
+      "forks": 1543,
       "topics": [
         "framework",
         "http",
@@ -14906,7 +14940,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-01-18T22:37:52Z",
-      "pushed_at": "2026-12-04T19:35:21Z",
+      "pushed_at": "2026-12-07T07:13:06Z",
       "starred_at": "2018-07-13T14:28:53Z"
     },
     {
@@ -14917,13 +14951,13 @@
       "description": "The Package Manager for the Swift Programming Language",
       "language": "Swift",
       "stars": 10262,
-      "forks": 1560,
+      "forks": 1561,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2015-10-23T21:41:12Z",
-      "pushed_at": "2026-12-06T09:57:04Z",
+      "pushed_at": "2026-12-08T02:58:07Z",
       "starred_at": "2018-07-04T02:53:54Z"
     },
     {
@@ -14933,7 +14967,7 @@
       "url": "https://github.com/Ramotion/folding-cell",
       "description": ":octocat: 📃 FoldingCell is an expanding content cell with animation made by @Ramotion",
       "language": "Swift",
-      "stars": 10170,
+      "stars": 10172,
       "forks": 1128,
       "topics": [
         "animation",
@@ -14974,8 +15008,8 @@
       "url": "https://github.com/FLEXTool/FLEX",
       "description": "An in-app debugging and exploration tool for iOS",
       "language": "Objective-C",
-      "stars": 14655,
-      "forks": 1793,
+      "stars": 14656,
+      "forks": 1794,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -14992,7 +15026,7 @@
       "description": "The unofficial WWDC app for macOS",
       "language": "Swift",
       "stars": 8745,
-      "forks": 766,
+      "forks": 765,
       "topics": [
         "apple",
         "developer-experience",
@@ -15151,8 +15185,8 @@
       "url": "https://github.com/bbbradsmith/nsfplay",
       "description": "Nintendo NES sound file NSF music player",
       "language": "C++",
-      "stars": 327,
-      "forks": 49,
+      "stars": 328,
+      "forks": 50,
       "topics": [
         "chiptune",
         "emulation",
@@ -15195,7 +15229,7 @@
       "description": "A delightful networking framework for iOS, macOS, watchOS, and tvOS.",
       "language": "Objective-C",
       "stars": 33311,
-      "forks": 10579,
+      "forks": 10580,
       "topics": [],
       "archived": true,
       "fork": false,
@@ -15245,8 +15279,8 @@
       "url": "https://github.com/CodeTips/BaiduNetdiskPlugin-macOS",
       "description": "For macOS.百度网盘 破解SVIP、下载速度限制~",
       "language": "Objective-C",
-      "stars": 8900,
-      "forks": 1738,
+      "stars": 8901,
+      "forks": 1737,
       "topics": [],
       "archived": true,
       "fork": false,
@@ -15262,7 +15296,7 @@
       "url": "https://github.com/ChenYilong/iOSInterviewQuestions",
       "description": "iOS interview questions;iOS面试题集锦（附答案）",
       "language": "Swift",
-      "stars": 9554,
+      "stars": 9555,
       "forks": 2778,
       "topics": [],
       "archived": false,
@@ -15302,7 +15336,7 @@
       "url": "https://github.com/tyilo/insert_dylib",
       "description": "Command line utility for inserting a dylib load command into a Mach-O binary",
       "language": "C",
-      "stars": 2112,
+      "stars": 2113,
       "forks": 379,
       "topics": [],
       "archived": false,
@@ -15336,8 +15370,8 @@
       "url": "https://github.com/jacksonliam/mjpg-streamer",
       "description": "Fork of http://sourceforge.net/projects/mjpg-streamer/",
       "language": "C",
-      "stars": 3255,
-      "forks": 1256,
+      "stars": 3254,
+      "forks": 1257,
       "topics": [],
       "archived": false,
       "fork": false,
@@ -15425,8 +15459,8 @@
       "url": "https://github.com/opencv/opencv",
       "description": "Open Source Computer Vision Library",
       "language": "C++",
-      "stars": 91873,
-      "forks": 57151,
+      "stars": 91885,
+      "forks": 57150,
       "topics": [
         "c-plus-plus",
         "computer-vision",
@@ -15438,7 +15472,7 @@
       "fork": false,
       "license": "Apache-2.0",
       "created_at": "2012-07-19T09:40:17Z",
-      "pushed_at": "2026-12-06T13:54:33Z",
+      "pushed_at": "2026-12-07T14:45:55Z",
       "starred_at": "2018-03-05T02:16:32Z"
     },
     {
@@ -15448,8 +15482,8 @@
       "url": "https://github.com/twbs/bootstrap",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
-      "stars": 175145,
-      "forks": 79067,
+      "stars": 175161,
+      "forks": 78977,
       "topics": [
         "bootstrap",
         "css",
@@ -15463,7 +15497,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2011-07-29T21:19:00Z",
-      "pushed_at": "2026-12-06T22:15:47Z",
+      "pushed_at": "2026-12-07T22:05:58Z",
       "starred_at": "2018-03-05T02:14:36Z"
     },
     {
@@ -15473,14 +15507,14 @@
       "url": "https://github.com/pcottle/learnGitBranching",
       "description": "An interactive git visualization and tutorial. Aspiring students of git can use this app to educate and challenge themselves towards mastery of git!",
       "language": "JavaScript",
-      "stars": 34298,
-      "forks": 6038,
+      "stars": 34308,
+      "forks": 6040,
       "topics": [],
       "archived": false,
       "fork": false,
       "license": "MIT",
       "created_at": "2012-08-13T22:36:09Z",
-      "pushed_at": "2026-12-05T18:10:40Z",
+      "pushed_at": "2026-12-07T21:53:52Z",
       "starred_at": "2018-03-05T02:14:15Z"
     },
     {
@@ -15550,8 +15584,8 @@
       "url": "https://github.com/gogs/gogs",
       "description": "The painless way to host your own Git service",
       "language": "Go",
-      "stars": 48030,
-      "forks": 5079,
+      "stars": 48036,
+      "forks": 5077,
       "topics": [
         "agent-orchestration",
         "agentic-ai",
@@ -15582,7 +15616,7 @@
       "url": "https://github.com/usbarmory/usbarmory",
       "description": "USB armory - The open source compact secure computer",
       "language": "Ruby",
-      "stars": 1514,
+      "stars": 1515,
       "forks": 218,
       "topics": [],
       "archived": false,
@@ -15617,7 +15651,7 @@
       "description": "The official documentation for Raspberry Pi computers and microcontrollers",
       "language": "Python",
       "stars": 5639,
-      "forks": 2081,
+      "forks": 2075,
       "topics": [
         "asciidoc",
         "documentation",
@@ -15639,8 +15673,8 @@
       "url": "https://github.com/kdn251/interviews",
       "description": "Everything you need to know to get the job.",
       "language": "Java",
-      "stars": 65577,
-      "forks": 12902,
+      "stars": 65579,
+      "forks": 12900,
       "topics": [
         "algorithm",
         "algorithm-challenges",
@@ -15677,8 +15711,8 @@
       "url": "https://github.com/xbmc/xbmc",
       "description": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.",
       "language": "C++",
-      "stars": 21593,
-      "forks": 6721,
+      "stars": 21600,
+      "forks": 6725,
       "topics": [
         "android",
         "c-plus-plus",
@@ -15702,7 +15736,7 @@
       "fork": false,
       "license": "GPL-2.0",
       "created_at": "2011-01-03T21:18:51Z",
-      "pushed_at": "2026-12-06T01:13:03Z",
+      "pushed_at": "2026-12-07T23:42:01Z",
       "starred_at": "2018-03-05T01:51:04Z"
     },
     {
@@ -15712,7 +15746,7 @@
       "url": "https://github.com/greatghoul/remote-working",
       "description": "收集整理远程工作相关的资料",
       "language": "Ruby",
-      "stars": 11842,
+      "stars": 11843,
       "forks": 899,
       "topics": [
         "china",
@@ -15762,8 +15796,8 @@
       "url": "https://github.com/pallets/flask",
       "description": "The Python micro framework for building web applications.",
       "language": "Python",
-      "stars": 74769,
-      "forks": 17337,
+      "stars": 74779,
+      "forks": 17341,
       "topics": [
         "flask",
         "jinja",
@@ -15804,7 +15838,7 @@
       "url": "https://github.com/certbot/certbot",
       "description": "Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol.",
       "language": "Python",
-      "stars": 33367,
+      "stars": 33370,
       "forks": 3510,
       "topics": [
         "acme",
@@ -15818,7 +15852,7 @@
       "fork": false,
       "license": "NOASSERTION",
       "created_at": "2014-11-12T02:52:20Z",
-      "pushed_at": "2026-12-04T22:47:37Z",
+      "pushed_at": "2026-12-07T19:24:22Z",
       "starred_at": "2018-03-05T01:38:28Z"
     },
     {
@@ -15845,7 +15879,7 @@
       "url": "https://github.com/microsoft/monaco-editor",
       "description": "A browser based code editor",
       "language": "JavaScript",
-      "stars": 47043,
+      "stars": 47048,
       "forks": 4184,
       "topics": [
         "browser",
@@ -15858,7 +15892,7 @@
       "fork": false,
       "license": "MIT",
       "created_at": "2016-06-07T16:56:31Z",
-      "pushed_at": "2026-12-06T14:34:34Z",
+      "pushed_at": "2026-12-07T08:00:29Z",
       "starred_at": "2018-03-01T01:27:16Z"
     },
     {
@@ -15960,7 +15994,7 @@
       "url": "https://github.com/resume/resume.github.com",
       "description": "Resumes generated using the GitHub informations",
       "language": "JavaScript",
-      "stars": 62906,
+      "stars": 62907,
       "forks": 1376,
       "topics": [],
       "archived": false,
@@ -16000,8 +16034,8 @@
       "url": "https://github.com/mkdocs/mkdocs",
       "description": "Project documentation with Markdown.",
       "language": "Python",
-      "stars": 22595,
-      "forks": 2676,
+      "stars": 22600,
+      "forks": 2679,
       "topics": [
         "documentation",
         "markdown",
@@ -16023,8 +16057,8 @@
       "url": "https://github.com/arut/nginx-rtmp-module",
       "description": "NGINX-based Media Streaming Server",
       "language": "C",
-      "stars": 14024,
-      "forks": 3576,
+      "stars": 14025,
+      "forks": 3574,
       "topics": [],
       "archived": false,
       "fork": false,
